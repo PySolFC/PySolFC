@@ -232,13 +232,13 @@ class SelectTileDialogWithPreview(MfxDialog):
         search_focus = notebook.apply_initial_tab(
             initial_tab, search_frame, self.list_searchtext)
 
-        if USE_PIL:
-            self.scaleOptions = {"Default": 0,
-                                 "Tile": 1,
-                                 "Stretch": 2,
-                                 "Preserve aspect ratio": 3}
-            scaleValues = list(self.scaleOptions.keys())
+        self.scaleOptions = {_("Default"): 0,
+                             _("Tile"): 1,
+                             _("Stretch"): 2,
+                             _("Preserve aspect ratio"): 3}
+        scaleValues = list(self.scaleOptions.keys())
 
+        if USE_PIL:
             self.scaling = tkinter.StringVar()
             self.scaling.set(next(key for key, value in
                                   self.scaleOptions.items()
@@ -283,16 +283,12 @@ class SelectTileDialogWithPreview(MfxDialog):
         self.textLoadScale.grid(row=2, column=1, sticky='ew',
                                 padx=padx, pady=pady)
 
-        self.loadScaling = tkinter.StringVar()
-        self.loadScaling.set(next(key for key, value in
-                             self.scaleOptions.items()
-                             if value == app.opt.tabletile_scale_method))
         self.labelLoadScale = tkinter.Label(loadfile_frame,
                                             text=_("Scaling:"),
                                             anchor="w")
 
-        scaleValues2 = scaleValues.copy()
-        scaleValues2.remove("Default")
+        scaleValues2 = [label for label, value in self.scaleOptions.items()
+                        if value != 0]
         self.fileScaling.set(scaleValues2[0])
 
         self.textLoadScale = PysolCombo(loadfile_frame, values=scaleValues2,
@@ -437,12 +433,12 @@ class SelectTileDialogWithPreview(MfxDialog):
             canvas.setTile(None)
             canvas.config(bg=self.app.opt.colors['table'])
             return
-        scaling = self.fileScaling.get()
+        scaling = self.scaleOptions[self.fileScaling.get()]
         stretch = 0
         save_aspect = 0
-        if scaling == 'Stretch':
+        if scaling == 2:
             stretch = 1
-        elif scaling == 'Preserve aspect ratio':
+        elif scaling == 3:
             stretch = 1
             save_aspect = 1
         if canvas.setTile(filename, stretch, save_aspect):
@@ -460,18 +456,19 @@ class SelectTileDialogWithPreview(MfxDialog):
         self.list.delete(0, "end")
         self.list.vbar_show = True
         tiles = self.manager.getAllSortedByName()
+        tile_type = self.criteria.typeOptions[self.criteria.type]
 
         results = []
         for tile in tiles:
             if tile.name == 'None':
                 continue
 
-            if (self.criteria.type == "Images" and os.path.basename(
+            if (tile_type == "images" and os.path.basename(
                     os.path.dirname(tile.filename)) not in
                     ('stretch', 'save-aspect', 'stretch-4k',
                      'save-aspect-4k')):
                 continue
-            if (self.criteria.type == "Tiles" and os.path.basename(
+            if (tile_type == "tiles" and os.path.basename(
                     os.path.dirname(tile.filename)) != 'tiles'):
                 continue
             if (self.criteria.size != ""
@@ -490,10 +487,10 @@ class SelectTileDialogWithPreview(MfxDialog):
 
     def loadFile(self):
         filetypes = [
-            ("All images", " ".join("%s" % type for type in IMAGE_EXTENSIONS)),
+            (_("All images"), " ".join(IMAGE_EXTENSIONS)),
             *[(_("%s files") % type.upper(), "*" + type)
               for type in IMAGE_EXTENSIONS],
-            ("All files", "*.*")
+            (_("All files"), "*.*")
         ]
 
         d = tkinter.filedialog.Open()
@@ -517,16 +514,16 @@ class SelectTileDialogWithPreview(MfxDialog):
                 text=_("The selected file no longer exists."), bitmap="error")
             return
         tile = Tile()
-        scaling = self.fileScaling.get()
+        scaling = self.scaleOptions[self.fileScaling.get()]
         searchDirs = []
-        if scaling == 'Stretch':
+        if scaling == 2:
             tile.stretch = 1
             searchDirs.append(os.path.join("tiles", "stretch"))
-        elif scaling == 'Preserve aspect ratio':
+        elif scaling == 3:
             tile.stretch = 1
             tile.save_aspect = 1
             searchDirs.append(os.path.join("tiles", "save-aspect"))
-        elif scaling == 'Tile':
+        elif scaling == 1:
             searchDirs.append("tiles-*")
         tile.name = self.nameFile.get()
         extension = Path(filename).suffix
@@ -660,11 +657,13 @@ class SearchCriteria:
         self.size = ""
 
         self.sizeOptions = {"": -1,
-                            "Tile": TTI.SIZE_TILE,
-                            "SD": TTI.SIZE_SD,
-                            "HD": TTI.SIZE_HD,
-                            "4K": TTI.SIZE_4K}
-        self.typeOptions = ("", "Images", "Tiles")
+                            _("Tile"): TTI.SIZE_TILE,
+                            _("SD"): TTI.SIZE_SD,
+                            _("HD"): TTI.SIZE_HD,
+                            _("4K"): TTI.SIZE_4K}
+        self.typeOptions = {"": "",
+                            _("Images"): "images",
+                            _("Tiles"): "tiles"}
 
 
 class SelectTileAdvancedSearch(MfxDialog):
@@ -693,7 +692,7 @@ class SelectTileAdvancedSearch(MfxDialog):
                       padx=1, pady=1)
         row += 1
 
-        typeValues = list(criteria.typeOptions)
+        typeValues = list(criteria.typeOptions.keys())
 
         labelType = tkinter.Label(top_frame, text=_("Type:"), anchor="w")
         labelType.grid(row=row, column=0, columnspan=1, sticky='ew',

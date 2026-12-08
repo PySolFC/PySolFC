@@ -153,7 +153,8 @@ class PysolStatusbar(MfxStatusbar):
                 ):
             self._createLabel(n, tooltip=t, width=w)
         #
-        label = self._createLabel('info', expand=True)
+        label = self._createLabel('info', tooltip=_('Help info'),
+                                  expand=True)
         label.config(padx=8)
 
 

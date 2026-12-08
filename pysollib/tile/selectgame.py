@@ -579,14 +579,13 @@ class SelectGameDialogWithPreview(SelectGameDialog):
                     and self.criteria.deckOptions[self.criteria.decks]
                     != game.decks):
                 continue
-            if (self.criteria.redeals != "" and
-                    self.criteria.redeals != "Other number of redeals"
-                    and self.criteria.redealOptions[self.criteria.redeals]
-                    != game.redeals):
-                continue
-            if self.criteria.redeals == "Other number of redeals"\
-                    and game.redeals < 4:
-                continue
+            if self.criteria.redeals != "":
+                redeals = self.criteria.redealOptions[self.criteria.redeals]
+                if redeals == 4:
+                    if game.redeals < 4:
+                        continue
+                elif redeals != game.redeals:
+                    continue
 
             compat_okay = True
             for name, games in GI.GAMES_BY_COMPATIBILITY:
@@ -615,16 +614,16 @@ class SelectGameDialogWithPreview(SelectGameDialog):
                     if self.criteria.version == name:
                         version_found = True
                         if (game.id in games and
-                                self.criteria.versioncompare != "New since"):
+                                self.criteria.versioncompare != "new since"):
                             version_okay = True
                             break
                     elif ((not version_found and
-                           self.criteria.versioncompare == "Present in")
+                           self.criteria.versioncompare == "present in")
                           or (version_found and
                               (self.criteria.versioncompare
-                               == "New since (inclusive)"
+                               == "new since inclusive"
                                or self.criteria.versioncompare
-                               == "New since"))):
+                               == "new since"))):
                         if game.id in games:
                             version_okay = True
                             break
@@ -710,7 +709,8 @@ class SelectGameDialogWithPreview(SelectGameDialog):
             self.criteria.redeals = d.redeals.get()
             self.criteria.compat = d.compat.get()
             self.criteria.inventor = d.inventor.get()
-            self.criteria.versioncompare = d.versioncompare.get()
+            self.criteria.versioncompare = (
+                self.criteria.versionCompareOptions[d.versioncompare.get()])
             self.criteria.version = d.version.get()
             self.criteria.statistics = d.statistics.get()
 
@@ -956,7 +956,7 @@ class SearchCriteria:
         self.redeals = ""
         self.compat = ""
         self.inventor = ""
-        self.versioncompare = "New in"
+        self.versioncompare = "new in"
         self.version = ""
         self.statistics = ""
 
@@ -991,40 +991,37 @@ class SearchCriteria:
         self.typeOptions = {
             (_(v) if v else ""): k for k, v in typeOptions.items()}
 
-        self.deckOptions = {"": 0,
-                            "1 deck games": 1,
-                            "2 deck games": 2,
-                            "3 deck games": 3,
-                            "4 deck games": 4}
-
         skillOptions = {-1: ""}
         skillOptions.update(GI.SKILL_LEVELS)
         self.skillOptions = {
             (_(v) if v else ""): k for k, v in skillOptions.items()}
 
         self.deckOptions = {"": 0,
-                            "1 deck games": 1,
-                            "2 deck games": 2,
-                            "3 deck games": 3,
-                            "4 deck games": 4}
+                            _("1 deck games"): 1,
+                            _("2 deck games"): 2,
+                            _("3 deck games"): 3,
+                            _("4 deck games"): 4}
 
         self.redealOptions = {"": -3,
-                              "No redeal": 0,
-                              "1 redeal": 1,
-                              "2 redeals": 2,
-                              "3 redeals": 3,
-                              "Unlimited redeals": -1,
-                              "Variable redeals": -2,
-                              "Other number of redeals": 4}
+                              _("No redeal"): 0,
+                              _("1 redeal"): 1,
+                              _("2 redeals"): 2,
+                              _("3 redeals"): 3,
+                              _("Unlimited redeals"): -1,
+                              _("Variable redeals"): -2,
+                              _("Other number of redeals"): 4}
 
-        self.versionCompareOptions = ("New in", "Present in", "New since",
-                                      "New since (inclusive)")
+        self.versionCompareOptions = {_("New in"): "new in",
+                                      _("Present in"): "present in",
+                                      _("New since"): "new since",
+                                      _("New since (inclusive)"):
+                                          "new since inclusive"}
 
         self.statisticsOptions = {"": "all",
-                                  "Games played": "played",
-                                  "Games played and won": "won",
-                                  "Games played and not won": "not won",
-                                  "Games not played": "not played"}
+                                  _("Games played"): "played",
+                                  _("Games played and won"): "won",
+                                  _("Games played and not won"): "not won",
+                                  _("Games not played"): "not played"}
 
 
 def _extract_names(game_info):
@@ -1060,7 +1057,9 @@ class SelectGameAdvancedSearch(MfxDialog):
         self.inventor = tkinter.StringVar()
         self.inventor.set(criteria.inventor)
         self.versioncompare = tkinter.StringVar()
-        self.versioncompare.set(criteria.versioncompare)
+        self.versioncompare.set(next(
+            label for label, value in criteria.versionCompareOptions.items()
+            if value == criteria.versioncompare))
         self.version = tkinter.StringVar()
         self.version.set(criteria.version)
         self.statistics = tkinter.StringVar()
@@ -1210,7 +1209,7 @@ class SelectGameAdvancedSearch(MfxDialog):
                           padx=1, pady=1)
         row += 1
 
-        versionCompareValues = list(criteria.versionCompareOptions)
+        versionCompareValues = list(criteria.versionCompareOptions.keys())
 
         labelVersion = tkinter.Label(top_frame, text=_("PySol version:"),
                                      anchor="w")

@@ -43,9 +43,9 @@ class BaseGameInfoDialog:
 
         #
         if gi.redeals == -2:
-            redeals = 'VARIABLE'
+            redeals = _('Variable')
         elif gi.redeals == -1:
-            redeals = 'UNLIMITED'
+            redeals = _('Unlimited')
         else:
             redeals = str(gi.redeals)
         cat = '<none>'
@@ -83,22 +83,22 @@ class BaseGameInfoDialog:
         else:
             hint = game.Hint_Class.__name__
         row = 0
-        for n, t in (('Name:', gi.name),
-                     ('Short name:', gi.short_name),
-                     ('ID:', gi.id),
-                     ('Alt names:', '\n'.join(gi.altnames)),
-                     ('PySol version:', version),
-                     ('Decks:', gi.decks),
-                     ('Cards:', gi.ncards),
-                     ('Redeals:', redeals),
-                     ('Category:', cat),
-                     ('Type:', type),
-                     ('Flags:', '\n'.join(flags)),
-                     ('Skill level:', skill_level),
-                     ('Rules filename:', gi.rules_filename),
-                     ('Module:', game.__module__),
-                     ('Class:', game.__class__.__name__),
-                     ('Hint:', hint),
+        for n, t in ((_('Name:'), gi.name),
+                     (_('Short name:'), gi.short_name),
+                     (_('ID:'), gi.id),
+                     (_('Alternate names:'), '\n'.join(gi.altnames)),
+                     (_('PySol version:'), version),
+                     (_('Decks:'), gi.decks),
+                     (_('Cards:'), gi.ncards),
+                     (_('Redeals:'), redeals),
+                     (_('Category:'), cat),
+                     (_('Type:'), type),
+                     (_('Flags:'), '\n'.join(flags)),
+                     (_('Skill level:'), skill_level),
+                     (_('Rules filename:'), gi.rules_filename),
+                     (_('Module:'), game.__module__),
+                     (_('Class:'), game.__class__.__name__),
+                     (_('Hint:'), hint),
                      ):
             if t:
                 self._calcToolkit().Label(
@@ -110,15 +110,15 @@ class BaseGameInfoDialog:
                 row += 1
 
         if game.s.talon:
-            self.showStacks(frame, row, 'Talon:', game.s.talon)
+            self.showStacks(frame, row, _('Talon:'), game.s.talon)
             row += 1
         if game.s.waste:
-            self.showStacks(frame, row, 'Waste:', game.s.waste)
+            self.showStacks(frame, row, _('Waste:'), game.s.waste)
             row += 1
         for t, s in (
-            ('Foundations:', game.s.foundations,),
-            ('Rows:',        game.s.rows,),
-            ('Reserves:',    game.s.reserves,),
+            (_('Foundations:'), game.s.foundations,),
+            (_('Rows:'),        game.s.rows,),
+            (_('Reserves:'),    game.s.reserves,),
                 ):
             if s:
                 self.showStacks(frame, row, t, s)

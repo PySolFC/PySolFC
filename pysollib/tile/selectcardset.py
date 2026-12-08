@@ -838,12 +838,12 @@ class SearchCriteria:
         self.compatible = False
 
         self.sizeOptions = {"": -1,
-                            "Tiny cardsets": CSI.SIZE_TINY,
-                            "Small cardsets": CSI.SIZE_SMALL,
-                            "Medium cardsets": CSI.SIZE_MEDIUM,
-                            "Large cardsets": CSI.SIZE_LARGE,
-                            "Extra Large cardsets": CSI.SIZE_XLARGE,
-                            "Hi-Res cardsets": CSI.SIZE_HIRES}
+                            _("Tiny cardsets"): CSI.SIZE_TINY,
+                            _("Small cardsets"): CSI.SIZE_SMALL,
+                            _("Medium cardsets"): CSI.SIZE_MEDIUM,
+                            _("Large cardsets"): CSI.SIZE_LARGE,
+                            _("Extra Large cardsets"): CSI.SIZE_XLARGE,
+                            _("Hi-Res cardsets"): CSI.SIZE_HIRES}
 
         typeOptions = {-1: ""}
         for key, name in CSI.TYPE_NAME.items():

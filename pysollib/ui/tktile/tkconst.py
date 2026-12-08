@@ -74,11 +74,23 @@ TOOLBAR_BUTTONS = (
     )
 
 STATUSBAR_ITEMS = (
-            ('stuck', "'You Are Stuck' indicator"),
-            ('time',  'Playing time'),
-            ('moves', 'Moves/Total moves'),
-            ('gamenumber', 'Game number'),
-            ('stats', 'Games played: won/lost'),
-            ('info', 'Number of cards'),
-            ('help', 'Help info')
+            ('stuck', n_("'You Are Stuck' indicator")),
+            ('time',  n_('Playing time')),
+            ('moves', n_('Moves/Total moves')),
+            ('gamenumber', n_('Game number')),
+            ('stats', n_('Games played: won/lost')),
+            ('info', n_('Number of cards')),
+            ('help', n_('Help info')),
+)
+
+# Used for Other Graphics styles.  References directory names.
+# Not used directly by the code, but used to support string
+# extraction for localization.  Will not cover user-added styles.
+GRAPHICS_STYLE_LABELS = (
+    n_("Arcade"),
+    n_("Classic"),
+    n_("Gold"),
+    n_("Material"),
+    n_("Modern"),
+    n_("Simple"),
 )
