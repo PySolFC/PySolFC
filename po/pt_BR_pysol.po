@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 14:58+0000\n"
+"POT-Creation-Date: 2026-12-08 00:47+0000\n"
 "PO-Revision-Date: 2026-11-26 17:48+0000\n"
 "Last-Translator: \"Joe R.\" <joeraz@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
@@ -106,7 +106,7 @@ msgstr "Resumo"
 
 #: data/pysolfc.glade:1133 pysollib/pysolgtk/statusbar.py:96
 #: pysollib/pysolgtk/tkstats.py:426 pysollib/tile/statusbar.py:153
-#: pysollib/tk/statusbar.py:149
+#: pysollib/tk/statusbar.py:149 pysollib/ui/tktile/tkconst.py:78
 msgid "Playing time"
 msgstr "Tempo de jogo"
 
@@ -147,7 +147,7 @@ msgid "Demo:"
 msgstr "Demo:"
 
 #: data/pysolfc.glade:1588 pysollib/tile/timeoutsdialog.py:64
-#: pysollib/tk/timeoutsdialog.py:61
+#: pysollib/tk/timeoutsdialog.py:61 pysollib/ui/tktile/gameinfodialog.py:101
 msgid "Hint:"
 msgstr "Dica:"
 
@@ -328,7 +328,7 @@ msgstr ""
 #: pysollib/pysolgtk/tkstats.py:558 pysollib/pysolgtk/tkwidget.py:150
 #: pysollib/tile/fontsdialog.py:152 pysollib/tile/fontsdialog.py:216
 #: pysollib/tile/playeroptionsdialog.py:90 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1336 pysollib/tile/selecttile.py:728
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
 #: pysollib/tile/soundoptionsdialog.py:160
 #: pysollib/tile/soundoptionsdialog.py:189
 #: pysollib/tile/soundoptionsdialog.py:238 pysollib/tile/timeoutsdialog.py:93
@@ -367,8 +367,8 @@ msgstr "&próximo número"
 #: pysollib/tile/fontsdialog.py:216 pysollib/tile/playeroptionsdialog.py:90
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectcardset.py:1033
 #: pysollib/tile/selectgame.py:317 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selectgame.py:1336 pysollib/tile/selecttile.py:393
-#: pysollib/tile/selecttile.py:728 pysollib/tile/soundoptionsdialog.py:160
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:389
+#: pysollib/tile/selecttile.py:727 pysollib/tile/soundoptionsdialog.py:160
 #: pysollib/tile/timeoutsdialog.py:93 pysollib/tile/tkwidget.py:394
 #: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
 #: pysollib/tk/fontsdialog.py:199 pysollib/tk/menubar.py:98
@@ -586,7 +586,7 @@ msgstr "Não foi possível encontrar o jogo: %(game)s"
 
 #: pysollib/app.py:661 pysollib/pysolgtk/selectgame.py:325
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selecttile.py:393 pysollib/tk/selectgame.py:443
+#: pysollib/tile/selecttile.py:389 pysollib/tk/selectgame.py:443
 #: pysollib/ui/tktile/menubar.py:565
 msgid "&Select"
 msgstr "&Selecionar"
@@ -700,12 +700,12 @@ msgid "&Play this game"
 msgstr "&Jogue este jogo"
 
 #: pysollib/app.py:672 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1336 pysollib/tile/selecttile.py:728
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
 msgid "C&lear"
 msgstr ""
 
 #: pysollib/app.py:673 pysollib/pysolgtk/selecttile.py:174
-#: pysollib/tile/selecttile.py:392 pysollib/tk/selecttile.py:167
+#: pysollib/tile/selecttile.py:388 pysollib/tk/selecttile.py:167
 msgid "&Solid color..."
 msgstr "&Cor sólida..."
 
@@ -2353,7 +2353,7 @@ msgstr "Harpa"
 
 #: pysollib/games/special/mughal.py:259 pysollib/kivy/menubar.py:969
 #: pysollib/pysolgtk/selecttile.py:111 pysollib/tile/selecttile.py:99
-#: pysollib/tk/selecttile.py:78
+#: pysollib/tk/selecttile.py:78 pysollib/ui/tktile/tkconst.py:92
 msgid "Gold"
 msgstr "Ouro"
 
@@ -2704,25 +2704,25 @@ msgstr "Jogos favoritos"
 msgid "Random game"
 msgstr ""
 
-#: pysollib/kivy/menubar.py:367
+#: pysollib/kivy/menubar.py:367 pysollib/tile/selectgame.py:1021
 #, fuzzy
 #| msgid "&Games played"
 msgid "Games played"
 msgstr "&Jogos jogados"
 
-#: pysollib/kivy/menubar.py:371
+#: pysollib/kivy/menubar.py:371 pysollib/tile/selectgame.py:1022
 #, fuzzy
 #| msgid "Games played and &won"
 msgid "Games played and won"
 msgstr "Jogos disputados e vencidos"
 
-#: pysollib/kivy/menubar.py:375
+#: pysollib/kivy/menubar.py:375 pysollib/tile/selectgame.py:1023
 #, fuzzy
 #| msgid "Games played and &not won"
 msgid "Games played and not won"
 msgstr "Jogos disputados e não ganhos"
 
-#: pysollib/kivy/menubar.py:379
+#: pysollib/kivy/menubar.py:379 pysollib/tile/selectgame.py:1024
 #, fuzzy
 #| msgid "Games not &played"
 msgid "Games not played"
@@ -3095,10 +3095,12 @@ msgid "Violet"
 msgstr ""
 
 #: pysollib/kivy/menubar.py:1049 pysollib/tile/selecttile.py:83
+#: pysollib/tile/selecttile.py:666
 msgid "Tiles"
 msgstr ""
 
 #: pysollib/kivy/menubar.py:1051 pysollib/tile/selecttile.py:87
+#: pysollib/tile/selecttile.py:665
 msgid "Images"
 msgstr ""
 
@@ -3292,13 +3294,14 @@ msgstr "Menu de Arquivos"
 msgid "Assists"
 msgstr "Assitências"
 
-#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:494
+#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:491
 #: pysollib/ui/tktile/menubar.py:1511
 #, python-format
 msgid "%s files"
 msgstr "Arquivos %s"
 
-#: pysollib/kivy/menubar.py:2177 pysollib/ui/tktile/menubar.py:1512
+#: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:493
+#: pysollib/ui/tktile/menubar.py:1512
 msgid "All files"
 msgstr "Todos os arquivos"
 
@@ -3467,22 +3470,26 @@ msgid "by Number of Decks"
 msgstr "por Número de Baralhos"
 
 #: pysollib/kivy/selectgame.py:237 pysollib/pysolgtk/selectgame.py:262
-#: pysollib/tile/selectgame.py:216 pysollib/tk/selectgame.py:212
+#: pysollib/tile/selectgame.py:216 pysollib/tile/selectgame.py:1000
+#: pysollib/tk/selectgame.py:212
 msgid "1 deck games"
 msgstr "1 jogo de baralho"
 
 #: pysollib/kivy/selectgame.py:239 pysollib/pysolgtk/selectgame.py:263
-#: pysollib/tile/selectgame.py:218 pysollib/tk/selectgame.py:214
+#: pysollib/tile/selectgame.py:218 pysollib/tile/selectgame.py:1001
+#: pysollib/tk/selectgame.py:214
 msgid "2 deck games"
 msgstr "2 jogos de baralho"
 
 #: pysollib/kivy/selectgame.py:241 pysollib/pysolgtk/selectgame.py:264
-#: pysollib/tile/selectgame.py:220 pysollib/tk/selectgame.py:216
+#: pysollib/tile/selectgame.py:220 pysollib/tile/selectgame.py:1002
+#: pysollib/tk/selectgame.py:216
 msgid "3 deck games"
 msgstr "3 jogos de baralho"
 
 #: pysollib/kivy/selectgame.py:243 pysollib/pysolgtk/selectgame.py:265
-#: pysollib/tile/selectgame.py:222 pysollib/tk/selectgame.py:218
+#: pysollib/tile/selectgame.py:222 pysollib/tile/selectgame.py:1003
+#: pysollib/tk/selectgame.py:218
 msgid "4 deck games"
 msgstr "4 jogos de baralho"
 
@@ -3492,39 +3499,45 @@ msgid "by Number of Redeals"
 msgstr "por Número de Redistribuição"
 
 #: pysollib/kivy/selectgame.py:247 pysollib/pysolgtk/selectgame.py:269
-#: pysollib/tile/selectgame.py:226 pysollib/tk/selectgame.py:222
+#: pysollib/tile/selectgame.py:226 pysollib/tile/selectgame.py:1006
+#: pysollib/tk/selectgame.py:222
 msgid "No redeal"
 msgstr "Nenhuma Redistribuição"
 
 #: pysollib/kivy/selectgame.py:249 pysollib/pysolgtk/selectgame.py:270
-#: pysollib/tile/selectgame.py:228 pysollib/tk/selectgame.py:224
+#: pysollib/tile/selectgame.py:228 pysollib/tile/selectgame.py:1007
+#: pysollib/tk/selectgame.py:224
 msgid "1 redeal"
 msgstr "Uma Redistribuição"
 
 #: pysollib/kivy/selectgame.py:251 pysollib/pysolgtk/selectgame.py:271
-#: pysollib/tile/selectgame.py:230 pysollib/tk/selectgame.py:226
+#: pysollib/tile/selectgame.py:230 pysollib/tile/selectgame.py:1008
+#: pysollib/tk/selectgame.py:226
 msgid "2 redeals"
 msgstr "Duas Redistribuições"
 
 #: pysollib/kivy/selectgame.py:253 pysollib/pysolgtk/selectgame.py:272
-#: pysollib/tile/selectgame.py:232 pysollib/tk/selectgame.py:228
+#: pysollib/tile/selectgame.py:232 pysollib/tile/selectgame.py:1009
+#: pysollib/tk/selectgame.py:228
 msgid "3 redeals"
 msgstr "Três Redistribuições"
 
 #: pysollib/kivy/selectgame.py:255 pysollib/pysolgtk/selectgame.py:273
-#: pysollib/tile/selectgame.py:234 pysollib/tk/selectgame.py:230
-#: pysollib/wizardutil.py:164
+#: pysollib/tile/selectgame.py:234 pysollib/tile/selectgame.py:1010
+#: pysollib/tk/selectgame.py:230 pysollib/wizardutil.py:164
 msgid "Unlimited redeals"
 msgstr "Re-distribuições ilimitadas"
 
 #: pysollib/kivy/selectgame.py:257 pysollib/pysolgtk/selectgame.py:274
-#: pysollib/tile/selectgame.py:236 pysollib/tk/selectgame.py:232
+#: pysollib/tile/selectgame.py:236 pysollib/tile/selectgame.py:1011
+#: pysollib/tk/selectgame.py:232
 #, fuzzy
 msgid "Variable redeals"
 msgstr "Redistribuição variável."
 
 #: pysollib/kivy/selectgame.py:259 pysollib/pysolgtk/selectgame.py:275
-#: pysollib/tile/selectgame.py:239 pysollib/tk/selectgame.py:235
+#: pysollib/tile/selectgame.py:239 pysollib/tile/selectgame.py:1012
+#: pysollib/tk/selectgame.py:235
 msgid "Other number of redeals"
 msgstr "Outro número de redistribuições"
 
@@ -3892,32 +3905,32 @@ msgid "by Size"
 msgstr "por Tamanho"
 
 #: pysollib/pysolgtk/selectcardset.py:160 pysollib/tile/selectcardset.py:147
-#: pysollib/tk/selectcardset.py:142
+#: pysollib/tile/selectcardset.py:841 pysollib/tk/selectcardset.py:142
 msgid "Tiny cardsets"
 msgstr "Mini sets de cartas"
 
 #: pysollib/pysolgtk/selectcardset.py:161 pysollib/tile/selectcardset.py:150
-#: pysollib/tk/selectcardset.py:145
+#: pysollib/tile/selectcardset.py:842 pysollib/tk/selectcardset.py:145
 msgid "Small cardsets"
 msgstr "Pequenos sets de cartas"
 
 #: pysollib/pysolgtk/selectcardset.py:162 pysollib/tile/selectcardset.py:153
-#: pysollib/tk/selectcardset.py:148
+#: pysollib/tile/selectcardset.py:843 pysollib/tk/selectcardset.py:148
 msgid "Medium cardsets"
 msgstr "Sets de cartas médios"
 
 #: pysollib/pysolgtk/selectcardset.py:163 pysollib/tile/selectcardset.py:156
-#: pysollib/tk/selectcardset.py:151
+#: pysollib/tile/selectcardset.py:844 pysollib/tk/selectcardset.py:151
 msgid "Large cardsets"
 msgstr "Sets de cartas grandes"
 
 #: pysollib/pysolgtk/selectcardset.py:164 pysollib/tile/selectcardset.py:159
-#: pysollib/tk/selectcardset.py:154
+#: pysollib/tile/selectcardset.py:845 pysollib/tk/selectcardset.py:154
 msgid "Extra Large cardsets"
 msgstr "Sets de cartas extra grandes"
 
 #: pysollib/pysolgtk/selectcardset.py:166 pysollib/tile/selectcardset.py:162
-#: pysollib/tk/selectcardset.py:157
+#: pysollib/tile/selectcardset.py:846 pysollib/tk/selectcardset.py:157
 msgid "Hi-Res cardsets"
 msgstr "Sets de cartas em alta resolução"
 
@@ -3949,51 +3962,54 @@ msgstr "Sobre o jogo"
 
 #: pysollib/pysolgtk/selectgame.py:114 pysollib/tile/selectcardset.py:912
 #: pysollib/tile/selectcardset.py:916 pysollib/tile/selectgame.py:464
-#: pysollib/tile/selectgame.py:767 pysollib/tile/selectgame.py:1093
-#: pysollib/tile/selectgame.py:1097 pysollib/tile/selecttile.py:277
-#: pysollib/tile/selecttile.py:279 pysollib/tile/selecttile.py:687
-#: pysollib/tile/selecttile.py:691 pysollib/tk/selectgame.py:398
-#: pysollib/wizardutil.py:113
+#: pysollib/tile/selectgame.py:767 pysollib/tile/selectgame.py:1092
+#: pysollib/tile/selectgame.py:1096 pysollib/tile/selecttile.py:277
+#: pysollib/tile/selecttile.py:279 pysollib/tile/selecttile.py:686
+#: pysollib/tile/selecttile.py:690 pysollib/tk/selectgame.py:398
+#: pysollib/ui/tktile/gameinfodialog.py:86 pysollib/wizardutil.py:113
 msgid "Name:"
 msgstr "Nome"
 
 #: pysollib/pysolgtk/selectgame.py:115 pysollib/tile/selectgame.py:465
-#: pysollib/tk/selectgame.py:399
+#: pysollib/tk/selectgame.py:399 pysollib/ui/tktile/gameinfodialog.py:89
 msgid "Alternate names:"
 msgstr "Nomes alternativos:"
 
 #: pysollib/pysolgtk/selectgame.py:116 pysollib/tile/selectgame.py:466
-#: pysollib/tile/selectgame.py:771 pysollib/tile/selectgame.py:1112
-#: pysollib/tile/selectgame.py:1117 pysollib/tk/selectgame.py:400
+#: pysollib/tile/selectgame.py:771 pysollib/tile/selectgame.py:1111
+#: pysollib/tile/selectgame.py:1116 pysollib/tk/selectgame.py:400
+#: pysollib/ui/tktile/gameinfodialog.py:94
 msgid "Category:"
 msgstr "Categoria:"
 
 #: pysollib/pysolgtk/selectgame.py:117 pysollib/tile/selectcardset.py:763
 #: pysollib/tile/selectcardset.py:937 pysollib/tile/selectcardset.py:941
 #: pysollib/tile/selectgame.py:467 pysollib/tile/selectgame.py:774
-#: pysollib/tile/selectgame.py:1142 pysollib/tile/selectgame.py:1146
-#: pysollib/tile/selecttile.py:698 pysollib/tile/selecttile.py:702
+#: pysollib/tile/selectgame.py:1141 pysollib/tile/selectgame.py:1145
+#: pysollib/tile/selecttile.py:697 pysollib/tile/selecttile.py:701
 #: pysollib/tk/selectcardset.py:448 pysollib/tk/selectgame.py:401
-#: pysollib/wizardutil.py:156 pysollib/wizardutil.py:204
-#: pysollib/wizardutil.py:269 pysollib/wizardutil.py:328
+#: pysollib/ui/tktile/gameinfodialog.py:95 pysollib/wizardutil.py:156
+#: pysollib/wizardutil.py:204 pysollib/wizardutil.py:269
+#: pysollib/wizardutil.py:328
 msgid "Type:"
 msgstr "Tipo:"
 
 #: pysollib/pysolgtk/selectgame.py:118 pysollib/tile/selectgame.py:468
-#: pysollib/tile/selectgame.py:1154 pysollib/tile/selectgame.py:1159
-#: pysollib/tk/selectgame.py:402 pysollib/wizardutil.py:124
+#: pysollib/tile/selectgame.py:1153 pysollib/tile/selectgame.py:1158
+#: pysollib/tk/selectgame.py:402 pysollib/ui/tktile/gameinfodialog.py:97
+#: pysollib/wizardutil.py:124
 msgid "Skill level:"
 msgstr "Nível de habilidade:"
 
 #: pysollib/pysolgtk/selectgame.py:119 pysollib/tile/selectgame.py:469
-#: pysollib/tile/selectgame.py:1167 pysollib/tile/selectgame.py:1171
-#: pysollib/tk/selectgame.py:403
+#: pysollib/tile/selectgame.py:1166 pysollib/tile/selectgame.py:1170
+#: pysollib/tk/selectgame.py:403 pysollib/ui/tktile/gameinfodialog.py:91
 msgid "Decks:"
 msgstr "Baralhos:"
 
 #: pysollib/pysolgtk/selectgame.py:120 pysollib/tile/selectgame.py:470
-#: pysollib/tile/selectgame.py:1179 pysollib/tile/selectgame.py:1183
-#: pysollib/tk/selectgame.py:404
+#: pysollib/tile/selectgame.py:1178 pysollib/tile/selectgame.py:1182
+#: pysollib/tk/selectgame.py:404 pysollib/ui/tktile/gameinfodialog.py:93
 msgid "Redeals:"
 msgstr "Redistribuições:"
 
@@ -4048,7 +4064,7 @@ msgstr "Todos os Planos de Fundo"
 msgid "(no tiles)"
 msgstr "(sem peças)"
 
-#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:413
+#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:409
 #: pysollib/tk/selecttile.py:185
 msgid "Select table color"
 msgstr "Selecionar cor da mesa"
@@ -4134,7 +4150,7 @@ msgid "Perfect game"
 msgstr "Jogo perfeito"
 
 #: pysollib/pysolgtk/statusbar.py:97 pysollib/tile/statusbar.py:154
-#: pysollib/tk/statusbar.py:150
+#: pysollib/tk/statusbar.py:150 pysollib/ui/tktile/tkconst.py:79
 msgid "Moves/Total moves"
 msgstr "Movimentos/Movimentos totais"
 
@@ -4142,12 +4158,12 @@ msgstr "Movimentos/Movimentos totais"
 #: pysollib/pysolgtk/tkstats.py:460 pysollib/stats.py:106
 #: pysollib/tile/statusbar.py:155 pysollib/tile/tkstats.py:758
 #: pysollib/tile/tkstats.py:788 pysollib/tk/statusbar.py:151
-#: pysollib/tk/tkstats.py:676
+#: pysollib/tk/tkstats.py:676 pysollib/ui/tktile/tkconst.py:80
 msgid "Game number"
 msgstr "Número do jogo"
 
 #: pysollib/pysolgtk/statusbar.py:99 pysollib/tile/statusbar.py:156
-#: pysollib/tk/statusbar.py:152
+#: pysollib/tk/statusbar.py:152 pysollib/ui/tktile/tkconst.py:81
 msgid "Games played: won/lost"
 msgstr "Jogos disputados: won/lost"
 
@@ -5032,12 +5048,13 @@ msgstr "Itálico"
 
 #: pysollib/tile/fontsdialog.py:112 pysollib/tile/selectcardset.py:768
 #: pysollib/tile/selectcardset.py:923 pysollib/tile/selectcardset.py:927
-#: pysollib/tile/selecttile.py:710 pysollib/tile/selecttile.py:714
+#: pysollib/tile/selecttile.py:709 pysollib/tile/selecttile.py:713
 #: pysollib/tk/selectcardset.py:453
 msgid "Size:"
 msgstr "Tamanho:"
 
-#: pysollib/tile/fontsdialog.py:193 pysollib/tk/fontsdialog.py:178
+#: pysollib/tile/fontsdialog.py:193 pysollib/tile/selecttile.py:235
+#: pysollib/tk/fontsdialog.py:178
 msgid "Default"
 msgstr "Predefinição"
 
@@ -5178,12 +5195,13 @@ msgstr "Dimensionamento automático"
 msgid "Preview scaling"
 msgstr ""
 
-#: pysollib/tile/selectcardset.py:390 pysollib/tk/selectcardset.py:281
+#: pysollib/tile/selectcardset.py:390 pysollib/tile/selecttile.py:238
+#: pysollib/tk/selectcardset.py:281
 msgid "Preserve aspect ratio"
 msgstr "Preservar a proporção"
 
-#: pysollib/tile/selectcardset.py:581 pysollib/tile/selectgame.py:692
-#: pysollib/tile/selecttile.py:589
+#: pysollib/tile/selectcardset.py:581 pysollib/tile/selectgame.py:691
+#: pysollib/tile/selecttile.py:586
 msgid "Advanced search"
 msgstr "Pesquisa avançada"
 
@@ -5250,79 +5268,97 @@ msgstr "Nomes Alternativos"
 msgid "Skill Level:"
 msgstr "Nível de habilidade:"
 
-#: pysollib/tile/selectgame.py:908
+#: pysollib/tile/selectgame.py:908 pysollib/ui/tktile/gameinfodialog.py:46
 #, fuzzy
 msgid "Variable"
 msgstr "variável"
 
-#: pysollib/tile/selectgame.py:910
+#: pysollib/tile/selectgame.py:910 pysollib/ui/tktile/gameinfodialog.py:48
 #, fuzzy
 msgid "Unlimited"
 msgstr "ilimitado"
 
-#: pysollib/tile/selectgame.py:1103
+#: pysollib/tile/selectgame.py:1014
+msgid "New in"
+msgstr "Novo em"
+
+#: pysollib/tile/selectgame.py:1015
+msgid "Present in"
+msgstr "Presente em"
+
+#: pysollib/tile/selectgame.py:1016
+msgid "New since"
+msgstr "Novo desde"
+
+#: pysollib/tile/selectgame.py:1017
+#, fuzzy
+#| msgid "New since"
+msgid "New since (inclusive)"
+msgstr "Novo desde"
+
+#: pysollib/tile/selectgame.py:1102
 msgid "Check alternate names"
 msgstr "Verificar nomes alternativos"
 
-#: pysollib/tile/selectgame.py:1126 pysollib/tile/selectgame.py:1131
+#: pysollib/tile/selectgame.py:1125 pysollib/tile/selectgame.py:1130
 msgid "Subcategory:"
 msgstr ""
 
-#: pysollib/tile/selectgame.py:1189 pysollib/tile/selectgame.py:1195
+#: pysollib/tile/selectgame.py:1188 pysollib/tile/selectgame.py:1194
 msgid "Compatibility:"
 msgstr "Compatibilidade:"
 
-#: pysollib/tile/selectgame.py:1201 pysollib/tile/selectgame.py:1207
+#: pysollib/tile/selectgame.py:1200 pysollib/tile/selectgame.py:1206
 msgid "Inventor:"
 msgstr "Inventor:"
 
-#: pysollib/tile/selectgame.py:1215 pysollib/tile/selectgame.py:1220
-#: pysollib/tile/selectgame.py:1228
+#: pysollib/tile/selectgame.py:1214 pysollib/tile/selectgame.py:1219
+#: pysollib/tile/selectgame.py:1227 pysollib/ui/tktile/gameinfodialog.py:90
 msgid "PySol version:"
 msgstr ""
 
-#: pysollib/tile/selectgame.py:1236 pysollib/tile/selectgame.py:1241
+#: pysollib/tile/selectgame.py:1235 pysollib/tile/selectgame.py:1240
 msgid "Play history:"
 msgstr ""
 
-#: pysollib/tile/selectgame.py:1249
+#: pysollib/tile/selectgame.py:1248
 msgid "Popular"
 msgstr "Popular"
 
-#: pysollib/tile/selectgame.py:1255
+#: pysollib/tile/selectgame.py:1254
 msgid "Recent"
 msgstr ""
 
-#: pysollib/tile/selectgame.py:1261
+#: pysollib/tile/selectgame.py:1260
 msgid "Favorite"
 msgstr ""
 
-#: pysollib/tile/selectgame.py:1269
+#: pysollib/tile/selectgame.py:1268
 msgid "Children's"
 msgstr "Filhos de"
 
-#: pysollib/tile/selectgame.py:1275
+#: pysollib/tile/selectgame.py:1274
 msgid "Scored"
 msgstr "Pontuados"
 
-#: pysollib/tile/selectgame.py:1281
+#: pysollib/tile/selectgame.py:1280
 msgid "Stripped Deck"
 msgstr "Baralho Despojado"
 
-#: pysollib/tile/selectgame.py:1288
+#: pysollib/tile/selectgame.py:1287
 msgid "Separate Decks"
 msgstr "Baralhos Separados"
 
-#: pysollib/tile/selectgame.py:1294 pysollib/tile/toolbar.py:179
+#: pysollib/tile/selectgame.py:1293 pysollib/tile/toolbar.py:179
 #: pysollib/tk/toolbar.py:188
 msgid "Open"
 msgstr "Abrir"
 
-#: pysollib/tile/selectgame.py:1300
+#: pysollib/tile/selectgame.py:1299
 msgid "Relaxed"
 msgstr "Relaxado"
 
-#: pysollib/tile/selectgame.py:1307
+#: pysollib/tile/selectgame.py:1306
 msgid "Original"
 msgstr ""
 
@@ -5330,14 +5366,22 @@ msgstr ""
 msgid "Solid Colors"
 msgstr "Cores sólidas"
 
-#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:516
-#: pysollib/tile/selecttile.py:547
+#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:513
+#: pysollib/tile/selecttile.py:544
 msgid "Import File"
 msgstr ""
 
 #: pysollib/tile/selecttile.py:224
 msgid "Tiles list"
 msgstr ""
+
+#: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:660
+msgid "Tile"
+msgstr "Peça"
+
+#: pysollib/tile/selecttile.py:237
+msgid "Stretch"
+msgstr "Esticar"
 
 #: pysollib/tile/selecttile.py:247 pysollib/tile/selecttile.py:251
 msgid "Image scaling:"
@@ -5348,32 +5392,50 @@ msgstr "Escalamento de Imagem"
 msgid "Select File..."
 msgstr "Selecionar "
 
-#: pysollib/tile/selecttile.py:291 pysollib/tile/selecttile.py:299
+#: pysollib/tile/selecttile.py:287 pysollib/tile/selecttile.py:295
 #, fuzzy
 msgid "Scaling:"
 msgstr "Escalamento de Imagem"
 
-#: pysollib/tile/selecttile.py:309
+#: pysollib/tile/selecttile.py:305
 msgid "Preview:"
 msgstr ""
 
-#: pysollib/tile/selecttile.py:349
+#: pysollib/tile/selecttile.py:345
 #, fuzzy
 msgid "Import"
 msgstr "Esportes"
 
-#: pysollib/tile/selecttile.py:355
+#: pysollib/tile/selecttile.py:351
 #, fuzzy
 #| msgid "&Cancel"
 msgid "Cancel"
 msgstr "&Cancelar"
 
-#: pysollib/tile/selecttile.py:517
+#: pysollib/tile/selecttile.py:490
+#, fuzzy
+#| msgid "All time"
+msgid "All images"
+msgstr "O tempo todo"
+
+#: pysollib/tile/selecttile.py:514
 msgid "The selected file no longer exists."
 msgstr ""
 
-#: pysollib/tile/selecttile.py:548
+#: pysollib/tile/selecttile.py:545
 msgid "Failed to import file."
+msgstr ""
+
+#: pysollib/tile/selecttile.py:661
+msgid "SD"
+msgstr ""
+
+#: pysollib/tile/selecttile.py:662
+msgid "HD"
+msgstr ""
+
+#: pysollib/tile/selecttile.py:663
+msgid "4K"
 msgstr ""
 
 #: pysollib/tile/solverdialog.py:48 pysollib/ui/tktile/solverdialog.py:60
@@ -5441,10 +5503,11 @@ msgstr ""
 "da próxima vez que você reiniciar "
 
 #: pysollib/tile/statusbar.py:152 pysollib/tk/statusbar.py:148
+#: pysollib/ui/tktile/tkconst.py:77
 msgid "'You Are Stuck' indicator"
 msgstr "Indicador 'Você está preso'"
 
-#: pysollib/tile/statusbar.py:157
+#: pysollib/tile/statusbar.py:157 pysollib/ui/tktile/tkconst.py:82
 msgid "Number of cards"
 msgstr ""
 
@@ -5594,6 +5657,12 @@ msgstr "Escolher..."
 msgid "Select name"
 msgstr "Selecione o nome"
 
+#: pysollib/tk/statusbar.py:156 pysollib/ui/tktile/tkconst.py:83
+#, fuzzy
+#| msgid "Help"
+msgid "Help info"
+msgstr "Ajuda"
+
 #: pysollib/tk/tkstats.py:512
 msgid "&Reset all..."
 msgstr "&Redefinir tudo..."
@@ -5621,6 +5690,68 @@ msgstr ""
 #: pysollib/ui/tktile/findcarddialog.py:46
 msgid "Find card"
 msgstr "Encontrar carta"
+
+#: pysollib/ui/tktile/gameinfodialog.py:87
+#, fuzzy
+#| msgid "Select name"
+msgid "Short name:"
+msgstr "Selecione o nome"
+
+#: pysollib/ui/tktile/gameinfodialog.py:88
+msgid "ID:"
+msgstr ""
+
+#: pysollib/ui/tktile/gameinfodialog.py:92
+#, fuzzy
+msgid "Cards:"
+msgstr "Sets de Cartas"
+
+#: pysollib/ui/tktile/gameinfodialog.py:96
+msgid "Flags:"
+msgstr ""
+
+#: pysollib/ui/tktile/gameinfodialog.py:98
+#, fuzzy
+#| msgid "Rules for this game"
+msgid "Rules filename:"
+msgstr "Regras para este jogo"
+
+#: pysollib/ui/tktile/gameinfodialog.py:99
+msgid "Module:"
+msgstr ""
+
+#: pysollib/ui/tktile/gameinfodialog.py:100
+#, fuzzy
+#| msgid "Classic"
+msgid "Class:"
+msgstr "Clássico"
+
+#: pysollib/ui/tktile/gameinfodialog.py:113
+#, fuzzy
+#| msgid "Talon"
+msgid "Talon:"
+msgstr "Talon"
+
+#: pysollib/ui/tktile/gameinfodialog.py:116
+#, fuzzy
+msgid "Waste:"
+msgstr "Gastar."
+
+#: pysollib/ui/tktile/gameinfodialog.py:119
+#, fuzzy
+#| msgid "Foundations"
+msgid "Foundations:"
+msgstr "Fundações"
+
+#: pysollib/ui/tktile/gameinfodialog.py:120
+msgid "Rows:"
+msgstr ""
+
+#: pysollib/ui/tktile/gameinfodialog.py:121
+#, fuzzy
+#| msgid "Reserves"
+msgid "Reserves:"
+msgstr "Reservas"
 
 #: pysollib/ui/tktile/menubar.py:27
 #, fuzzy
@@ -6449,6 +6580,30 @@ msgstr "Texto ao lado de ícones"
 msgid "Text only"
 msgstr "Somente texto"
 
+#: pysollib/ui/tktile/tkconst.py:90
+msgid "Arcade"
+msgstr ""
+
+#: pysollib/ui/tktile/tkconst.py:91
+msgid "Classic"
+msgstr "Clássico"
+
+#: pysollib/ui/tktile/tkconst.py:93
+#, fuzzy
+#| msgid "Wisteria"
+msgid "Material"
+msgstr "Glicínias"
+
+#: pysollib/ui/tktile/tkconst.py:94
+msgid "Modern"
+msgstr ""
+
+#: pysollib/ui/tktile/tkconst.py:95
+#, fuzzy
+#| msgid "Samples"
+msgid "Simple"
+msgstr "Amostras"
+
 #: pysollib/util.py:47
 msgid "black"
 msgstr "preto"
@@ -6834,21 +6989,6 @@ msgstr "Movimento Inicial"
 #~ msgid "Playable Preview - %(game)s"
 #~ msgstr "Preview Jogável - %(game)s"
 
-#~ msgid "New in"
-#~ msgstr "Novo em"
-
-#~ msgid "Present in"
-#~ msgstr "Presente em"
-
-#~ msgid "New since"
-#~ msgstr "Novo desde"
-
-#~ msgid "Tile"
-#~ msgstr "Peça"
-
-#~ msgid "Stretch"
-#~ msgstr "Esticar"
-
 #~ msgid "Change theme"
 #~ msgstr "Alterar tema"
 
@@ -6859,9 +6999,6 @@ msgstr "Movimento Inicial"
 #~ msgstr ""
 #~ "Essas configurações entrarão em vigor\n"
 #~ "da próxima vez que reiniciar %(app)s"
-
-#~ msgid "Classic"
-#~ msgstr "Clássico"
 
 #~ msgid "Aqua"
 #~ msgstr "Água"
