@@ -41,5 +41,6 @@ Enhancements
 Translations
 ============
 
+* [PySolFC on Weblate](https://hosted.weblate.org/projects/pysolfc/)
 * Holger Schäkel <Holger@Schaekel-row.de> (de)
 * Jerzy Trzeciak <artusek@wp.pl> (pl)

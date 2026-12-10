@@ -1,5 +1,13 @@
 [[news]]
 === News
+* _7 December, 2026:_ PySolFC is now on Weblate to support new
+translations.  We currently support 8 languages in addition to English,
+and are looking for contributors to help maintain our existing translations,
+add support for new ones, and review and refine the current translations.
+Additionally, prior to the next release, we plan to run machine translation to
+fill in any remaining gaps in the localizations, to ensure they're as complete as
+possible.  If you are interested in helping, join us on
+https://hosted.weblate.org/projects/pysolfc/[Weblate].
 * _2 November, 2026:_ There is a new stable release
 https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-3.7.0/[PySolFC
 v3.7.0]. New in this release:
