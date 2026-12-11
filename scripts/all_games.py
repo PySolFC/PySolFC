@@ -21,9 +21,10 @@ os.environ['LANG'] = 'C'
 builtins.__dict__['_'] = lambda x: x
 builtins.__dict__['n_'] = lambda x: x
 
-pysollib_path = os.path.join(sys.path[0], '..')
+pysollib_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 sys.path[0] = os.path.normpath(pysollib_path)
 rules_dir = os.path.normpath(os.path.join(pysollib_path, 'data/html/rules'))
+rules_url_prefix = '../data/html/rules'
 # pprint(sys.path)
 # print rules_dir
 html_mode = None
@@ -131,7 +132,6 @@ def by_type():
 
 
 def all_games(sort_by='id'):
-    # rules_dir = 'rules'
     print('''<table><thead>
 <tr><th>ID</th><th>Name</th><th>Alternate names</th><th>Type</th></tr>
 </thead>
@@ -156,13 +156,15 @@ def all_games(sort_by='id'):
         altnames = '<br/>'.join(gi.altnames)
         fn = os.path.join(rules_dir, rules_fn)
         if os.path.exists(fn):
+            rules_url = (rules_url_prefix.replace('\\', '/').rstrip('/')
+                         + '/' + rules_fn)
             print('''<tr>
 <td>%s</td>
 <td> <a href="%s" title="Rules for this game">%s</a> </td>
 <td>%s</td>
 <td>%s</td>
 </tr>
-''' % (id, fn, name, altnames, gt))
+''' % (id, rules_url, name, altnames, gt))
         else:
             print('''<tr>
 <td>%s</td>
@@ -276,7 +278,7 @@ if len(sys.argv) < 2 or sys.argv[1] == 'html':
     if len(sys.argv) > 2:
         sort_by = sys.argv[2]
     if len(sys.argv) > 3:
-        rules_dir = sys.argv[3]
+        rules_url_prefix = sys.argv[3]
     if len(sys.argv) > 4:
         html_mode = sys.argv[4]
     create_html(sort_by)
