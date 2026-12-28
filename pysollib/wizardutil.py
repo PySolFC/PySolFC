@@ -23,7 +23,7 @@
 
 import os
 
-from pysollib.gamedb import GI, hideGame, loadGame
+from pysollib.gamedb import GAME_DB, GI, loadGame
 from pysollib.layout import Layout
 from pysollib.mygettext import _, n_
 from pysollib.stack import AC_FoundationStack, \
@@ -480,7 +480,7 @@ registerCustomGame(MyCustomGame)
 
 
 def delete_game(app, game):
-    hideGame(game)
+    GAME_DB.unregister(game.id)
     app.stats.deleteGameStats(game.id)
     fn = game.MODULE_FILENAME
     os.remove(fn)

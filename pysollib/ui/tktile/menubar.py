@@ -1443,6 +1443,10 @@ class PysolMenubarTkCommon:
         games = list(filter(select_func_custom, games))
         self.updateGamesMenu(menu, games)
 
+    def invalidateGameSelectionTree(self):
+        dialog_class = self._calcSelectGameDialog()
+        dialog_class.TreeDataHolder_Class.data = None
+
     def updateBookmarkMenuState(self):
         state = self._getEnabledState
         mp1 = self.menupath.get(".menubar.edit.setbookmark")
@@ -2369,6 +2373,8 @@ Error while saving game.
 
         if SELECT_GAME_MENU:
             self.updateCustomGamesMenu()
+
+        self.invalidateGameSelectionTree()
 
     def toolbarConfig(self, w, v):
         if self._cancelDrag(break_pause=False):

@@ -900,6 +900,41 @@ class GameManager:
             self.callback()
         self._num_games += 1
 
+    def unregister(self, gameid):
+        gi = self.__all_games.pop(gameid, None)
+        if gi is None:
+            return None
+
+        self.__games.pop(gameid, None)
+
+        # Remove all names and IDs pointing to the game.
+        for names in (self.__gamenames, self.__all_gamenames):
+            for name, entry in list(names.items()):
+                if entry.id == gameid:
+                    del names[name]
+
+        self.__games_for_solver[:] = [
+            id for id in self.__games_for_solver if id != gameid
+        ]
+
+        # Recompute counts for the remaining games.
+        self.registered_game_types.clear()
+        for entry in self.__games.values():
+            game_type = entry.si.game_type
+            self.registered_game_types[game_type] = (
+                    self.registered_game_types.get(game_type, 0) + 1
+            )
+
+        self.__games_by_id = None
+        self.__games_by_name = None
+        self.__games_by_short_name = None
+        self.__games_by_altname = None
+
+        if self.__selected_key == gameid:
+            self.__selected_key = -1
+
+        return gi
+
     #
     # access games database - we do not expose hidden games
     #
