@@ -224,6 +224,15 @@ class tkHTMLParser(htmllib.HTMLParser):
         self.formatter.assert_line_data()
         self.formatter.add_line_break()
 
+    def end_p(self):
+        self.formatter.end_paragraph(0)
+
+    def start_div(self, attrs):
+        self.formatter.end_paragraph(0)
+
+    def end_div(self):
+        self.formatter.end_paragraph(0)
+
     def handle_image(self, src, alt, ismap, align, width, height):
         self.formatter.writer.viewer.showImage(
             src, alt, ismap, align, width, height)

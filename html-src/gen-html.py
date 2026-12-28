@@ -107,7 +107,9 @@ alink="#FF0000">
 <br>
 '''
 main_footer = '''
+<div>
 %(back_to_index_link)s
+</div>
 <hr>
 <i>PySolFC Documentation - version ''' + VERSION + '''</i>
 </body>
@@ -265,6 +267,8 @@ def gen_rules_html():
             print(_fmt(wikipedia_header, {'title': title}), file=outfile)
         with open(os.path.join(dir, filename), 'r', encoding='utf-8') as file:
             print(file.read(), file=outfile)
+        if footer:
+            footer += '<br>'
         print(_fmt(rules_footer, {'footer': footer}), file=outfile)
         outfile.close()
 
