@@ -128,7 +128,7 @@ class SoundOptionsDialog(MfxDialog):
             # remove "Apply" button
             kw.strings[1] = None
         #
-        frame = tkinter.LabelFrame(top_frame, text=_('Enable samles'),
+        frame = tkinter.LabelFrame(top_frame, text=_('Enable samples'),
                                    padx=5, pady=5)
         frame.pack(expand=True, fill='both', padx=5, pady=5)
         frame.columnconfigure(0, weight=1)
