@@ -32,6 +32,7 @@ if TOOLKIT == 'tk':
     from pysollib.ui.tktile.findcarddialog import *  # noqa: F401,F403
     from pysollib.ui.tktile.fullpicturedialog import *  # noqa: F401,F403
     if USE_TILE:
+        from pysollib.tile.addldatafolderdialog import *  # noqa: F401,F403
         from pysollib.tile.tkwidget import *  # noqa: F401,F403
         from pysollib.tile.tkhtml import *  # noqa: F401,F403
         from pysollib.tile.edittextdialog import *  # noqa: F401,F403
@@ -50,6 +51,7 @@ if TOOLKIT == 'tk':
         from pysollib.tile.selectcardset import *  # noqa: F401,F403
         from pysollib.tile.selecttree import *  # noqa: F401,F403
     else:
+        from pysollib.tk.addldatafolderdialog import *  # noqa: F401,F403
         from pysollib.tk.tkwidget import *  # noqa: F401,F403
         from pysollib.tk.tkhtml import *  # noqa: F401,F403
         from pysollib.tk.edittextdialog import *  # noqa: F401,F403

@@ -931,6 +931,10 @@ class PysolMenubarTkCommon:
         submenu = MfxMenu(menu, label=n_("Othe&r graphics"))
         createOtherGraphicsMenu(self, submenu)
 
+        menu.add_separator()
+        menu.add_command(label=n_("&Data folders..."),
+                         command=self.mOptAddlDataFolders)
+
         # menu.add_checkbutton(
         #     label=n_("Startup splash sc&reen"),
         #     variable=self.tkopt.splashscreen,

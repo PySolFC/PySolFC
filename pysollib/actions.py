@@ -885,6 +885,24 @@ class PysolMenubar(PysolMenubarTk):
             self.app.opt.timeouts['highlight_samerank'] = \
                 d.highlight_samerank_timeout
 
+    def mOptAddlDataFolders(self, *args):
+        from pysollib.pysoltk import AddlDataFoldersDialog
+
+        if self._cancelDrag(break_pause=False):
+            return
+        wasPaused = False
+        if not self.game.pause:
+            self.game.doPause()
+            wasPaused = True
+        try:
+            d = AddlDataFoldersDialog(
+                self.top, _("Data folders"), self.app)
+        finally:
+            if wasPaused and self.game.pause:
+                self.game.doPause()
+        if d.status == 0 and d.button == 0:
+            self.app.opt.additional_data_folders = d.additional_data_folders
+
     #
     # Help menu
     #
