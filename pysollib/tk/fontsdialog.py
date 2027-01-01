@@ -42,29 +42,28 @@ class FontChooserDialog(MfxDialog):
         self.font_size = 12
         self.font_weight = 'normal'
         self.font_slant = 'roman'
+        self.font_underline = False
 
         if init_font is not None:
-            assert 2 <= len(init_font) <= 4
+            assert 2 <= len(init_font) <= 5
             assert isinstance(init_font[1], int)
             self.font_family, self.font_size = init_font[:2]
-            if len(init_font) > 2:
-                if init_font[2] in ['bold', 'normal']:
-                    self.font_weight = init_font[2]
-                elif init_font[2] in ['italic', 'roman']:
-                    self.font_slant = init_font[2]
+
+            for style in init_font[2:]:
+                if style in ('bold', 'normal'):
+                    self.font_weight = style
+                elif style in ('italic', 'roman'):
+                    self.font_slant = style
+                elif style == 'underline':
+                    self.font_underline = True
                 else:
-                    raise ValueError('invalid font style: '+init_font[2])
-                if len(init_font) > 3:
-                    if init_font[3] in ['bold', 'normal']:
-                        self.font_weight = init_font[3]
-                    elif init_font[2] in ['italic', 'roman']:
-                        self.font_slant = init_font[3]
-                    else:
-                        raise ValueError('invalid font style: '+init_font[3])
+                    raise ValueError('invalid font style: ' + style)
 
         # self.family_var = tkinter.StringVar()
         self.weight_var = tkinter.BooleanVar()
         self.slant_var = tkinter.BooleanVar()
+        self.underline_var = tkinter.BooleanVar()
+        self.underline_var.set(self.font_underline)
         self.size_var = tkinter.IntVar()
 
         frame = tkinter.Frame(top_frame)
@@ -90,12 +89,16 @@ class FontChooserDialog(MfxDialog):
                                   command=self.fontupdate,
                                   variable=self.slant_var)
         cb2.grid(row=3, column=0, columnspan=2, sticky='we')
+        cb3 = tkinter.Checkbutton(frame, text=_('Underline'),
+                                  command=self.fontupdate,
+                                  variable=self.underline_var)
+        cb3.grid(row=4, column=0, columnspan=2, sticky='we')
 
         sc = tkinter.Scale(frame, from_=6, to=40, resolution=1,
                            # label='Size',
                            orient='horizontal',
                            command=self.fontupdate, variable=self.size_var)
-        sc.grid(row=4, column=0, columnspan=2, sticky='news')
+        sc.grid(row=5, column=0, columnspan=2, sticky='news')
         #
         self.size_var.set(self.font_size)
         self.weight_var.set(self.font_weight == 'bold')
@@ -118,6 +121,8 @@ class FontChooserDialog(MfxDialog):
 
         self.font = (self.font_family, self.font_size,
                      self.font_slant, self.font_weight)
+        if self.underline_var.get():
+            self.font += ('underline',)
 
     def fontupdate(self, *args):
         if self.list_box.curselection():
@@ -125,8 +130,11 @@ class FontChooserDialog(MfxDialog):
         self.font_weight = 'bold' if self.weight_var.get() else 'normal'
         self.font_slant = 'italic' if self.slant_var.get() else 'roman'
         self.font_size = self.size_var.get()
-        self.entry.configure(font=(self.font_family, self.font_size,
-                                   self.font_slant, self.font_weight))
+        font = (self.font_family, self.font_size,
+                self.font_slant, self.font_weight)
+        if self.underline_var.get():
+            font += ('underline',)
+        self.entry.configure(font=font)
 
     def initKw(self, kw):
         kw = KwStruct(kw,
