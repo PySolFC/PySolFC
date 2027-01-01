@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 22:07+0100\n"
+"POT-Creation-Date: 2027-01-01 18:43+0000\n"
 "PO-Revision-Date: 2026-12-23 21:07+0000\n"
 "Last-Translator: CHIN <p2006@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
@@ -118,7 +118,7 @@ msgstr "步數"
 msgid "Total moves"
 msgstr "總步數"
 
-#: data/pysolfc.glade:1280 pysollib/settings.py:74
+#: data/pysolfc.glade:1280 pysollib/settings.py:76
 msgid "Top 10"
 msgstr "前 10 名"
 
@@ -204,7 +204,7 @@ msgstr "醒目提示不相符的牌："
 #: data/pysolfc.glade:2743 data/pysolfc.glade:2820 data/pysolfc.glade:3622
 #: data/pysolfc.glade:3699 data/pysolfc.glade:3776 data/pysolfc.glade:3853
 #: data/pysolfc.glade:3930 data/pysolfc.glade:4007 data/pysolfc.glade:4084
-#: pysollib/tile/fontsdialog.py:196 pysollib/tk/fontsdialog.py:181
+#: pysollib/tile/fontsdialog.py:207 pysollib/tk/fontsdialog.py:189
 #: pysollib/ui/tktile/colorsdialog.py:92
 msgid "Change..."
 msgstr "變更…"
@@ -217,43 +217,43 @@ msgstr "文字前景色："
 msgid "Set font"
 msgstr "設定字型"
 
-#: data/pysolfc.glade:3216 pysollib/tile/fontsdialog.py:176
-#: pysollib/tk/fontsdialog.py:163
+#: data/pysolfc.glade:3216 pysollib/tile/fontsdialog.py:187
+#: pysollib/tk/fontsdialog.py:171
 msgid "HTML: "
 msgstr "HTML： "
 
-#: data/pysolfc.glade:3242 pysollib/tile/fontsdialog.py:177
-#: pysollib/tk/fontsdialog.py:164
+#: data/pysolfc.glade:3242 pysollib/tile/fontsdialog.py:188
+#: pysollib/tk/fontsdialog.py:172
 msgid "Small: "
 msgstr "小： "
 
-#: data/pysolfc.glade:3268 pysollib/tile/fontsdialog.py:178
-#: pysollib/tk/fontsdialog.py:165
+#: data/pysolfc.glade:3268 pysollib/tile/fontsdialog.py:189
+#: pysollib/tk/fontsdialog.py:173
 msgid "Fixed: "
 msgstr "固定寬度： "
 
-#: data/pysolfc.glade:3294 pysollib/tile/fontsdialog.py:179
-#: pysollib/tk/fontsdialog.py:166
+#: data/pysolfc.glade:3294 pysollib/tile/fontsdialog.py:190
+#: pysollib/tk/fontsdialog.py:174
 msgid "Tableau default: "
 msgstr "主牌區預設： "
 
-#: data/pysolfc.glade:3320 pysollib/tile/fontsdialog.py:180
-#: pysollib/tk/fontsdialog.py:167
+#: data/pysolfc.glade:3320 pysollib/tile/fontsdialog.py:191
+#: pysollib/tk/fontsdialog.py:175
 msgid "Tableau fixed: "
 msgstr "主牌區固定寬度： "
 
-#: data/pysolfc.glade:3346 pysollib/tile/fontsdialog.py:182
-#: pysollib/tk/fontsdialog.py:169
+#: data/pysolfc.glade:3346 pysollib/tile/fontsdialog.py:193
+#: pysollib/tk/fontsdialog.py:177
 msgid "Tableau small: "
 msgstr "主牌區小字： "
 
-#: data/pysolfc.glade:3372 pysollib/tile/fontsdialog.py:181
-#: pysollib/tk/fontsdialog.py:168
+#: data/pysolfc.glade:3372 pysollib/tile/fontsdialog.py:192
+#: pysollib/tk/fontsdialog.py:176
 msgid "Tableau large: "
 msgstr "主牌區大字： "
 
 #: data/pysolfc.glade:4127 pysollib/pysolgtk/menubar.py:678
-#: pysollib/ui/tktile/menubar.py:1694
+#: pysollib/ui/tktile/menubar.py:1702
 msgid "Sound settings"
 msgstr "音效設定"
 
@@ -272,9 +272,11 @@ msgstr "音效音量："
 msgid "Music volume:"
 msgstr "音樂音量："
 
-#: data/pysolfc.glade:4392 pysollib/tk/soundoptionsdialog.py:131
-msgid "Enable samles"
-msgstr "啟用音效"
+#: data/pysolfc.glade:4392 pysollib/tile/soundoptionsdialog.py:156
+#: pysollib/tile/soundoptionsdialog.py:165
+#: pysollib/tk/soundoptionsdialog.py:131
+msgid "Enable samples"
+msgstr "啟用音效樣本"
 
 #: pysollib/actions.py:276 pysollib/kivy/menubar.py:405
 #: pysollib/kivy/toolbar.py:156 pysollib/kivy/toolbar.py:242
@@ -283,8 +285,8 @@ msgid "New game"
 msgstr "新遊戲"
 
 #: pysollib/actions.py:291 pysollib/kivy/menubar.py:2051
-#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1361
-#: pysollib/ui/tktile/menubar.py:1381
+#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1365
+#: pysollib/ui/tktile/menubar.py:1385
 msgid "Select game"
 msgstr "選擇遊戲"
 
@@ -320,17 +322,17 @@ msgstr ""
 #: pysollib/kivy/tkwidget.py:104 pysollib/pysolgtk/playeroptionsdialog.py:79
 #: pysollib/pysolgtk/selecttile.py:174 pysollib/pysolgtk/tkhtml.py:540
 #: pysollib/pysolgtk/tkstats.py:558 pysollib/pysolgtk/tkwidget.py:150
-#: pysollib/tile/fontsdialog.py:152 pysollib/tile/fontsdialog.py:216
+#: pysollib/tile/fontsdialog.py:163 pysollib/tile/fontsdialog.py:227
 #: pysollib/tile/playeroptionsdialog.py:90 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:731
 #: pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tile/soundoptionsdialog.py:211
 #: pysollib/tile/soundoptionsdialog.py:273 pysollib/tile/timeoutsdialog.py:93
 #: pysollib/tile/tkstats.py:104 pysollib/tile/tkstats.py:612
 #: pysollib/tile/tkstats.py:726 pysollib/tile/tkstats.py:814
 #: pysollib/tile/tkwidget.py:149 pysollib/tile/tkwidget.py:394
-#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
-#: pysollib/tk/fontsdialog.py:199 pysollib/tk/playeroptionsdialog.py:66
+#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:141
+#: pysollib/tk/fontsdialog.py:207 pysollib/tk/playeroptionsdialog.py:66
 #: pysollib/tk/playeroptionsdialog.py:141 pysollib/tk/selectcardset.py:315
 #: pysollib/tk/selectcardset.py:510 pysollib/tk/selecttile.py:167
 #: pysollib/tk/soundoptionsdialog.py:155 pysollib/tk/soundoptionsdialog.py:196
@@ -340,9 +342,10 @@ msgstr ""
 #: pysollib/tk/tkstats.py:718 pysollib/tk/tkstats.py:802
 #: pysollib/tk/tkstats.py:969 pysollib/tk/tkwidget.py:140
 #: pysollib/tk/tkwidget.py:350 pysollib/tk/wizarddialog.py:131
+#: pysollib/ui/tktile/addldatafolderdialog.py:124
 #: pysollib/ui/tktile/colorsdialog.py:124
 #: pysollib/ui/tktile/edittextdialog.py:40
-#: pysollib/ui/tktile/gameinfodialog.py:152 pysollib/ui/tktile/tkhtml.py:439
+#: pysollib/ui/tktile/gameinfodialog.py:152 pysollib/ui/tktile/tkhtml.py:468
 msgid "&OK"
 msgstr "確定(&O)"
 
@@ -357,21 +360,23 @@ msgstr "下一個編號(&N)"
 #: pysollib/kivy/selectcardset.py:56
 #: pysollib/pysolgtk/playeroptionsdialog.py:79
 #: pysollib/pysolgtk/selectcardset.py:230 pysollib/pysolgtk/selectgame.py:325
-#: pysollib/pysolgtk/selecttile.py:174 pysollib/tile/fontsdialog.py:152
-#: pysollib/tile/fontsdialog.py:216 pysollib/tile/playeroptionsdialog.py:90
+#: pysollib/pysolgtk/selecttile.py:174 pysollib/tile/fontsdialog.py:163
+#: pysollib/tile/fontsdialog.py:227 pysollib/tile/playeroptionsdialog.py:90
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectcardset.py:1033
 #: pysollib/tile/selectgame.py:317 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:389
-#: pysollib/tile/selecttile.py:727 pysollib/tile/soundoptionsdialog.py:182
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:393
+#: pysollib/tile/selecttile.py:731 pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tile/timeoutsdialog.py:93 pysollib/tile/tkwidget.py:394
-#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
-#: pysollib/tk/fontsdialog.py:199 pysollib/tk/menubar.py:98
+#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:141
+#: pysollib/tk/fontsdialog.py:207 pysollib/tk/menubar.py:98
 #: pysollib/tk/menubar.py:99 pysollib/tk/playeroptionsdialog.py:66
 #: pysollib/tk/playeroptionsdialog.py:141 pysollib/tk/selectcardset.py:315
 #: pysollib/tk/selectgame.py:312 pysollib/tk/selectgame.py:443
 #: pysollib/tk/selecttile.py:167 pysollib/tk/soundoptionsdialog.py:155
 #: pysollib/tk/timeoutsdialog.py:91 pysollib/tk/tkwidget.py:350
-#: pysollib/tk/wizarddialog.py:131 pysollib/ui/tktile/colorsdialog.py:124
+#: pysollib/tk/wizarddialog.py:131
+#: pysollib/ui/tktile/addldatafolderdialog.py:124
+#: pysollib/ui/tktile/colorsdialog.py:124
 #: pysollib/ui/tktile/edittextdialog.py:40
 msgid "&Cancel"
 msgstr "取消(&C)"
@@ -571,6 +576,10 @@ msgstr "設定玩家選項"
 msgid "Set fonts"
 msgstr "設定字型"
 
+#: pysollib/actions.py:899
+msgid "Data folders"
+msgstr ""
+
 #: pysollib/app.py:446 pysollib/main.py:421
 #, python-format
 msgid "can't find game: %(game)s"
@@ -578,16 +587,16 @@ msgstr "找不到遊戲：%(game)s"
 
 #: pysollib/app.py:661 pysollib/pysolgtk/selectgame.py:325
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selecttile.py:389 pysollib/tk/selectgame.py:443
+#: pysollib/tile/selecttile.py:393 pysollib/tk/selectgame.py:443
 #: pysollib/ui/tktile/menubar.py:569
 msgid "&Select"
 msgstr "選擇(&S)"
 
-#: pysollib/app.py:661 pysollib/help.py:46
+#: pysollib/app.py:661 pysollib/help.py:47
 msgid "&Nice"
 msgstr "不錯(&N)"
 
-#: pysollib/app.py:661 pysollib/help.py:48
+#: pysollib/app.py:661 pysollib/help.py:49
 msgid "&Enjoy"
 msgstr "好好享受(&E)"
 
@@ -677,7 +686,7 @@ msgstr "規則(&R)"
 msgid "&Info..."
 msgstr "資訊…(&I)"
 
-#: pysollib/app.py:669 pysollib/help.py:46
+#: pysollib/app.py:669 pysollib/help.py:47
 msgid "&Credits"
 msgstr "製作名單(&C)"
 
@@ -692,12 +701,12 @@ msgid "&Play this game"
 msgstr "玩這款遊戲(&P)"
 
 #: pysollib/app.py:672 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:731
 msgid "C&lear"
 msgstr "清除(&L)"
 
 #: pysollib/app.py:673 pysollib/pysolgtk/selecttile.py:174
-#: pysollib/tile/selecttile.py:388 pysollib/tk/selecttile.py:167
+#: pysollib/tile/selecttile.py:392 pysollib/tk/selecttile.py:167
 msgid "&Solid color..."
 msgstr "純色…(&S)"
 
@@ -1080,7 +1089,7 @@ msgstr ""
 "\n"
 "請回報這個程式錯誤。"
 
-#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2333
+#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2341
 msgid "Save game error"
 msgstr "儲存遊戲錯誤"
 
@@ -2443,25 +2452,25 @@ msgid ""
 "regardless of sequence."
 msgstr "主牌區。不限花色向下疊牌；任何牌面朝上的牌都可移動，不受順序限制。"
 
-#: pysollib/help.py:43
+#: pysollib/help.py:44
 msgid "A Python Solitaire Game Collection"
 msgstr "以 Python 製作的接龍遊戲合集"
 
-#: pysollib/help.py:45
+#: pysollib/help.py:46
 msgid "A World Domination Project"
 msgstr "征服世界的計畫"
 
-#: pysollib/help.py:49
+#: pysollib/help.py:50
 #, python-format
 msgid "Version %s"
 msgstr "版本 %s"
 
-#: pysollib/help.py:50
+#: pysollib/help.py:51
 #, python-format
 msgid "About %s"
 msgstr "關於 %s"
 
-#: pysollib/help.py:52
+#: pysollib/help.py:53
 #, python-format
 msgid ""
 "PySol Fan Club edition\n"
@@ -2494,11 +2503,11 @@ msgstr ""
 "\n"
 "如需本應用程式的更多資訊，請造訪"
 
-#: pysollib/help.py:93
+#: pysollib/help.py:95
 msgid "Credits"
 msgstr "製作名單"
 
-#: pysollib/help.py:94
+#: pysollib/help.py:96
 #, python-format
 msgid ""
 "%(app)s credits go to:\n"
@@ -2525,12 +2534,12 @@ msgstr ""
 "Python、%(gui_library)s、SDL 與 Linux 團隊，\n"
 "讓這個程式得以實現"
 
-#: pysollib/help.py:131 pysollib/kivy/tkhtml.py:706
+#: pysollib/help.py:133 pysollib/kivy/tkhtml.py:706
 #, python-format
 msgid "%s HTML Problem"
 msgstr "%s HTML 問題"
 
-#: pysollib/help.py:132
+#: pysollib/help.py:134
 #, python-format
 msgid ""
 "Cannot find help document\n"
@@ -2539,7 +2548,7 @@ msgstr ""
 "找不到說明文件\n"
 "%s"
 
-#: pysollib/help.py:145
+#: pysollib/help.py:147
 #, python-format
 msgid "%s Help"
 msgstr "%s 說明"
@@ -3013,12 +3022,12 @@ msgid "Violet"
 msgstr "紫羅蘭色"
 
 #: pysollib/kivy/menubar.py:1049 pysollib/tile/selecttile.py:83
-#: pysollib/tile/selecttile.py:666
+#: pysollib/tile/selecttile.py:670
 msgid "Tiles"
 msgstr "牌磚"
 
 #: pysollib/kivy/menubar.py:1051 pysollib/tile/selecttile.py:87
-#: pysollib/tile/selecttile.py:665
+#: pysollib/tile/selecttile.py:669
 msgid "Images"
 msgstr "圖片"
 
@@ -3194,7 +3203,7 @@ msgstr "關於 %s…"
 msgid "Menu"
 msgstr "選單"
 
-#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1302
+#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1306
 msgid "<none>"
 msgstr "<無>"
 
@@ -3210,14 +3219,14 @@ msgstr "檔案選單"
 msgid "Assists"
 msgstr "輔助功能"
 
-#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:491
-#: pysollib/ui/tktile/menubar.py:1515
+#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:495
+#: pysollib/ui/tktile/menubar.py:1523
 #, python-format
 msgid "%s files"
 msgstr "%s 檔案"
 
-#: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:493
-#: pysollib/ui/tktile/menubar.py:1516
+#: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:497
+#: pysollib/ui/tktile/menubar.py:1524
 msgid "All files"
 msgstr "所有檔案"
 
@@ -3229,11 +3238,11 @@ msgstr "正在從以下位置載入遊戲："
 msgid "game saved to:"
 msgstr "遊戲已儲存至："
 
-#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1983
+#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1991
 msgid "Note"
 msgstr "注意"
 
-#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1984
+#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1992
 #, python-format
 msgid ""
 "These settings will take effect\n"
@@ -3253,7 +3262,7 @@ msgstr "載入(&L)"
 msgid "Select cardset"
 msgstr "選擇牌組圖樣"
 
-#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2319
+#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2327
 msgid "Solitaire Wizard"
 msgstr "接龍精靈"
 
@@ -3786,7 +3795,7 @@ msgstr "開啟遊戲"
 msgid "Save Game"
 msgstr "儲存遊戲"
 
-#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2072
+#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2080
 msgid "Select table background"
 msgstr "選擇桌面背景"
 
@@ -3879,9 +3888,9 @@ msgstr "關於遊戲"
 #: pysollib/pysolgtk/selectgame.py:114 pysollib/tile/selectcardset.py:912
 #: pysollib/tile/selectcardset.py:916 pysollib/tile/selectgame.py:464
 #: pysollib/tile/selectgame.py:767 pysollib/tile/selectgame.py:1092
-#: pysollib/tile/selectgame.py:1096 pysollib/tile/selecttile.py:277
-#: pysollib/tile/selecttile.py:279 pysollib/tile/selecttile.py:686
-#: pysollib/tile/selecttile.py:690 pysollib/tk/selectgame.py:398
+#: pysollib/tile/selectgame.py:1096 pysollib/tile/selecttile.py:280
+#: pysollib/tile/selecttile.py:282 pysollib/tile/selecttile.py:690
+#: pysollib/tile/selecttile.py:694 pysollib/tk/selectgame.py:398
 #: pysollib/ui/tktile/gameinfodialog.py:86 pysollib/wizardutil.py:113
 msgid "Name:"
 msgstr "名稱："
@@ -3902,7 +3911,7 @@ msgstr "分類："
 #: pysollib/tile/selectcardset.py:937 pysollib/tile/selectcardset.py:941
 #: pysollib/tile/selectgame.py:467 pysollib/tile/selectgame.py:774
 #: pysollib/tile/selectgame.py:1141 pysollib/tile/selectgame.py:1145
-#: pysollib/tile/selecttile.py:697 pysollib/tile/selecttile.py:701
+#: pysollib/tile/selecttile.py:701 pysollib/tile/selecttile.py:705
 #: pysollib/tk/selectcardset.py:448 pysollib/tk/selectgame.py:401
 #: pysollib/ui/tktile/gameinfodialog.py:95 pysollib/wizardutil.py:156
 #: pysollib/wizardutil.py:204 pysollib/wizardutil.py:269
@@ -3979,7 +3988,7 @@ msgstr "所有背景"
 msgid "(no tiles)"
 msgstr "（沒有桌面圖樣）"
 
-#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:409
+#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:413
 #: pysollib/tk/selecttile.py:185
 msgid "Select table color"
 msgstr "選擇桌面色彩"
@@ -4087,7 +4096,7 @@ msgstr "已遊玩遊戲：獲勝／落敗"
 msgid "Close"
 msgstr "關閉"
 
-#: pysollib/pysolgtk/tkhtml.py:440 pysollib/ui/tktile/tkhtml.py:319
+#: pysollib/pysolgtk/tkhtml.py:440 pysollib/ui/tktile/tkhtml.py:348
 #, python-format
 msgid ""
 "%(app)s HTML limitation:\n"
@@ -4104,11 +4113,11 @@ msgstr ""
 "開啟以下 URL：\n"
 "%(url)s\n"
 
-#: pysollib/pysolgtk/tkhtml.py:467 pysollib/ui/tktile/tkhtml.py:347
+#: pysollib/pysolgtk/tkhtml.py:467 pysollib/ui/tktile/tkhtml.py:376
 msgid "Unable to service request:\n"
 msgstr "無法處理要求：\n"
 
-#: pysollib/pysolgtk/tkhtml.py:538 pysollib/ui/tktile/tkhtml.py:436
+#: pysollib/pysolgtk/tkhtml.py:538 pysollib/ui/tktile/tkhtml.py:465
 #, python-format
 msgid "%(app)s HTML Problem"
 msgstr "%(app)s HTML 問題"
@@ -4901,35 +4910,39 @@ msgstr "未獲勝"
 msgid "Perfect"
 msgstr "完美"
 
-#: pysollib/tile/fontsdialog.py:89 pysollib/tk/fontsdialog.py:76
+#: pysollib/tile/fontsdialog.py:88 pysollib/tk/fontsdialog.py:75
 msgid "abcdefghABCDEFGH"
 msgstr "abcdefghABCDEFGH"
 
-#: pysollib/tile/fontsdialog.py:100
+#: pysollib/tile/fontsdialog.py:102
 msgid "Fonts list"
 msgstr "字型清單"
 
-#: pysollib/tile/fontsdialog.py:102 pysollib/tk/fontsdialog.py:85
+#: pysollib/tile/fontsdialog.py:104 pysollib/tk/fontsdialog.py:84
 msgid "Bold"
 msgstr "粗體"
 
-#: pysollib/tile/fontsdialog.py:106 pysollib/tk/fontsdialog.py:89
+#: pysollib/tile/fontsdialog.py:108 pysollib/tk/fontsdialog.py:88
 msgid "Italic"
 msgstr "斜體"
 
-#: pysollib/tile/fontsdialog.py:112 pysollib/tile/selectcardset.py:768
+#: pysollib/tile/fontsdialog.py:112 pysollib/tk/fontsdialog.py:92
+msgid "Underline"
+msgstr ""
+
+#: pysollib/tile/fontsdialog.py:118 pysollib/tile/selectcardset.py:768
 #: pysollib/tile/selectcardset.py:923 pysollib/tile/selectcardset.py:927
-#: pysollib/tile/selecttile.py:709 pysollib/tile/selecttile.py:713
+#: pysollib/tile/selecttile.py:713 pysollib/tile/selecttile.py:717
 #: pysollib/tk/selectcardset.py:453
 msgid "Size:"
 msgstr "大小："
 
-#: pysollib/tile/fontsdialog.py:193 pysollib/tile/selecttile.py:235
-#: pysollib/tk/fontsdialog.py:178
+#: pysollib/tile/fontsdialog.py:204 pysollib/tile/selecttile.py:235
+#: pysollib/tk/fontsdialog.py:186
 msgid "Default"
 msgstr "預設"
 
-#: pysollib/tile/fontsdialog.py:207 pysollib/tk/fontsdialog.py:191
+#: pysollib/tile/fontsdialog.py:218 pysollib/tk/fontsdialog.py:199
 msgid "Select font"
 msgstr "選擇字型"
 
@@ -5060,7 +5073,7 @@ msgid "Preserve aspect ratio"
 msgstr "保持長寬比"
 
 #: pysollib/tile/selectcardset.py:581 pysollib/tile/selectgame.py:691
-#: pysollib/tile/selecttile.py:586
+#: pysollib/tile/selecttile.py:590
 msgid "Advanced search"
 msgstr "進階搜尋"
 
@@ -5216,8 +5229,8 @@ msgstr "原創"
 msgid "Solid Colors"
 msgstr "純色"
 
-#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:513
-#: pysollib/tile/selecttile.py:544
+#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:517
+#: pysollib/tile/selecttile.py:548
 msgid "Import File"
 msgstr "匯入檔案"
 
@@ -5225,7 +5238,7 @@ msgstr "匯入檔案"
 msgid "Tiles list"
 msgstr "桌面圖樣清單"
 
-#: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:660
+#: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:664
 msgid "Tile"
 msgstr "桌面圖樣"
 
@@ -5237,47 +5250,47 @@ msgstr "延展"
 msgid "Image scaling:"
 msgstr "圖片縮放："
 
-#: pysollib/tile/selecttile.py:264
+#: pysollib/tile/selecttile.py:267
 msgid "Select File..."
 msgstr "選擇檔案…"
 
-#: pysollib/tile/selecttile.py:287 pysollib/tile/selecttile.py:295
+#: pysollib/tile/selecttile.py:290 pysollib/tile/selecttile.py:298
 msgid "Scaling:"
 msgstr "縮放："
 
-#: pysollib/tile/selecttile.py:305
+#: pysollib/tile/selecttile.py:308
 msgid "Preview:"
 msgstr "預覽："
 
-#: pysollib/tile/selecttile.py:345
+#: pysollib/tile/selecttile.py:350
 msgid "Import"
 msgstr "匯入"
 
-#: pysollib/tile/selecttile.py:351
+#: pysollib/tile/selecttile.py:356
 msgid "Cancel"
 msgstr "取消"
 
-#: pysollib/tile/selecttile.py:490
+#: pysollib/tile/selecttile.py:494
 msgid "All images"
 msgstr "所有圖片"
 
-#: pysollib/tile/selecttile.py:514
+#: pysollib/tile/selecttile.py:518
 msgid "The selected file no longer exists."
 msgstr "選取的檔案已不存在。"
 
-#: pysollib/tile/selecttile.py:545
+#: pysollib/tile/selecttile.py:549
 msgid "Failed to import file."
 msgstr "匯入檔案失敗。"
 
-#: pysollib/tile/selecttile.py:661
+#: pysollib/tile/selecttile.py:665
 msgid "SD"
 msgstr "SD"
 
-#: pysollib/tile/selecttile.py:662
+#: pysollib/tile/selecttile.py:666
 msgid "HD"
 msgstr "HD"
 
-#: pysollib/tile/selecttile.py:663
+#: pysollib/tile/selecttile.py:667
 msgid "4K"
 msgstr "4K"
 
@@ -5313,11 +5326,6 @@ msgstr "已啟用音樂"
 #: pysollib/tile/soundoptionsdialog.py:147
 msgid "Music volume"
 msgstr "音樂音量"
-
-#: pysollib/tile/soundoptionsdialog.py:156
-#: pysollib/tile/soundoptionsdialog.py:165
-msgid "Enable samples"
-msgstr "啟用音效樣本"
 
 #: pysollib/tile/soundoptionsdialog.py:199
 msgid "No music found"
@@ -5523,6 +5531,34 @@ msgstr "本次遊玩紀錄…(&L)"
 #: pysollib/tk/tkstats.py:596
 msgid "&Full log..."
 msgstr "完整紀錄…(&F)"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:50
+msgid "Additional data folders:"
+msgstr ""
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:67
+msgid "Add..."
+msgstr "新增…"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:70
+msgid "Remove"
+msgstr "移除"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:76
+#, fuzzy
+#| msgid ""
+#| "These settings will take effect\n"
+#| "the next time you restart the %(app)s"
+msgid "Data folder changes will take effect the next time you restart the app."
+msgstr ""
+"這些設定將於下次重新啟動 %(app)s\n"
+"時生效"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:95
+#, fuzzy
+#| msgid "Select table color"
+msgid "Select data folder"
+msgstr "選擇桌面色彩"
 
 #: pysollib/ui/tktile/colorsdialog.py:79
 msgid "Highlight same rank/suit 1:"
@@ -6170,94 +6206,94 @@ msgstr "狀態列(&U)"
 msgid "Othe&r graphics"
 msgstr "其他圖形(&R)"
 
-msgid "Add..."
-msgstr "新增…"
+#: pysollib/ui/tktile/menubar.py:935
+#, fuzzy
+#| msgid "&Colors..."
+msgid "&Data folders..."
+msgstr "色彩…(&C)"
 
-msgid "Remove"
-msgstr "移除"
-
-#: pysollib/ui/tktile/menubar.py:953
+#: pysollib/ui/tktile/menubar.py:957
 msgid "&Help"
 msgstr "說明(&H)"
 
-#: pysollib/ui/tktile/menubar.py:956
+#: pysollib/ui/tktile/menubar.py:960
 msgid "&Contents"
 msgstr "目錄(&C)"
 
-#: pysollib/ui/tktile/menubar.py:959
+#: pysollib/ui/tktile/menubar.py:963
 msgid "&How to use PySol"
 msgstr "如何使用 PySol(&H)"
 
-#: pysollib/ui/tktile/menubar.py:962
+#: pysollib/ui/tktile/menubar.py:966
 msgid "&Rules for this game"
 msgstr "本遊戲的規則(&R)"
 
-#: pysollib/ui/tktile/menubar.py:966
+#: pysollib/ui/tktile/menubar.py:970
 msgid "What's &new?"
 msgstr "新功能(&N)"
 
-#: pysollib/ui/tktile/menubar.py:969
+#: pysollib/ui/tktile/menubar.py:973
 msgid "R&eport a bug"
 msgstr "回報程式錯誤(&E)"
 
-#: pysollib/ui/tktile/menubar.py:972
+#: pysollib/ui/tktile/menubar.py:976
 msgid "&License terms"
 msgstr "授權條款(&L)"
 
-#: pysollib/ui/tktile/menubar.py:977
+#: pysollib/ui/tktile/menubar.py:981
 #, python-format
 msgid "&About %s..."
 msgstr "關於 %s…(&A)"
 
-#: pysollib/ui/tktile/menubar.py:1135
+#: pysollib/ui/tktile/menubar.py:1139
 msgid "All &games..."
 msgstr "所有遊戲…(&G)"
 
-#: pysollib/ui/tktile/menubar.py:1197
+#: pysollib/ui/tktile/menubar.py:1201
 msgid "&Mahjongg games"
 msgstr "麻將遊戲(&M)"
 
-#: pysollib/ui/tktile/menubar.py:1222
+#: pysollib/ui/tktile/menubar.py:1226
 msgid "&Popular games"
 msgstr "熱門遊戲(&P)"
 
-#: pysollib/ui/tktile/menubar.py:1230
+#: pysollib/ui/tktile/menubar.py:1234
 msgid "&French games"
 msgstr "法式撲克牌遊戲(&F)"
 
-#: pysollib/ui/tktile/menubar.py:1237
+#: pysollib/ui/tktile/menubar.py:1241
 msgid "&Oriental games"
 msgstr "東方遊戲(&O)"
 
-#: pysollib/ui/tktile/menubar.py:1245
+#: pysollib/ui/tktile/menubar.py:1249
 msgid "&Special games"
 msgstr "特殊遊戲(&S)"
 
-#: pysollib/ui/tktile/menubar.py:1251
+#: pysollib/ui/tktile/menubar.py:1255
 msgid "&Custom games"
 msgstr "自訂遊戲(&C)"
 
-#: pysollib/ui/tktile/menubar.py:1260
+#: pysollib/ui/tktile/menubar.py:1264
 msgid "&All games by name"
 msgstr "依名稱列出所有遊戲(&A)"
 
-#: pysollib/ui/tktile/menubar.py:1425
+#: pysollib/ui/tktile/menubar.py:1429
 msgid "&Clear recent games"
 msgstr "清除最近玩過的遊戲(&C)"
 
-#: pysollib/ui/tktile/menubar.py:1533
+#: pysollib/ui/tktile/menubar.py:1541
 msgid "Clear recent games"
 msgstr "清除最近玩過的遊戲"
 
-#: pysollib/ui/tktile/menubar.py:1534
+#: pysollib/ui/tktile/menubar.py:1542
 msgid "Clear the recent games list?"
 msgstr "要清除最近玩過的遊戲清單嗎？"
 
-#: pysollib/ui/tktile/menubar.py:1569
+#: pysollib/ui/tktile/menubar.py:1577
 msgid "Export game error"
 msgstr "匯出遊戲錯誤"
 
-#: pysollib/ui/tktile/menubar.py:1570
+#: pysollib/ui/tktile/menubar.py:1578
 msgid ""
 "\n"
 "Unsupported game for export.\n"
@@ -6265,11 +6301,11 @@ msgstr ""
 "\n"
 "不支援匯出此遊戲。\n"
 
-#: pysollib/ui/tktile/menubar.py:1606 pysollib/ui/tktile/menubar.py:1640
+#: pysollib/ui/tktile/menubar.py:1614 pysollib/ui/tktile/menubar.py:1648
 msgid "Import game error"
 msgstr "匯入遊戲錯誤"
 
-#: pysollib/ui/tktile/menubar.py:1607
+#: pysollib/ui/tktile/menubar.py:1615
 msgid ""
 "\n"
 "Unsupported game for import.\n"
@@ -6277,7 +6313,7 @@ msgstr ""
 "\n"
 "不支援匯入此遊戲。\n"
 
-#: pysollib/ui/tktile/menubar.py:2334
+#: pysollib/ui/tktile/menubar.py:2342
 #, python-format
 msgid ""
 "\n"
@@ -6290,11 +6326,11 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: pysollib/ui/tktile/menubar.py:2361
+#: pysollib/ui/tktile/menubar.py:2369
 msgid "Delete game"
 msgstr "刪除遊戲"
 
-#: pysollib/ui/tktile/menubar.py:2362
+#: pysollib/ui/tktile/menubar.py:2370
 #, python-format
 msgid "Delete the game %s?"
 msgstr "要刪除遊戲 %s 嗎？"
@@ -6725,3 +6761,6 @@ msgstr "保留格（Reserves）"
 #: pysollib/wizardutil.py:397
 msgid "Opening deal"
 msgstr "開局發牌"
+
+#~ msgid "Enable samles"
+#~ msgstr "啟用音效"
