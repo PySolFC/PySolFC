@@ -2535,7 +2535,7 @@ msgid ""
 "Copyright (C) 1998 - 2003 Markus F.X.J. Oberhumer.\n"
 "Copyright (C) 2003 Mt. Hood Playing Card Co.\n"
 "Copyright (C) 2005 - 2009 Skomoroh.\n"
-"Copyright (C) 2020 - 2026 PySolFC.\n"
+"Copyright (C) 2020 - %(copyrightyear)s PySolFC.\n"
 "All Rights Reserved.\n"
 "\n"
 "PySol is free software distributed under the terms\n"
@@ -6387,6 +6387,12 @@ msgstr "Statuszeile"
 #| msgid "Other graphics"
 msgid "Othe&r graphics"
 msgstr "Graphik Varianten"
+
+msgid "Add..."
+msgstr "Hinzufügen..."
+
+msgid "Remove"
+msgstr "Entfernen"
 
 #: pysollib/ui/tktile/menubar.py:953
 msgid "&Help"

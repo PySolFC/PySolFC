@@ -35,6 +35,8 @@ PACKAGE_URL = 'http://pysolfc.sourceforge.io/'
 VERSION_TUPLE = (3, 7, 0)
 VERSION = '.'.join(map(str, VERSION_TUPLE))
 
+COPYRIGHT_YEAR = '2027'
+
 # Tk windowing system (auto set up in init.py)
 WIN_SYSTEM = 'x11'                      # win32, x11, aqua, classic
 

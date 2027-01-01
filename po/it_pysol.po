@@ -2556,7 +2556,7 @@ msgid ""
 "Copyright (C) 1998 - 2003 Markus F.X.J. Oberhumer.\n"
 "Copyright (C) 2003 Mt. Hood Playing Card Co.\n"
 "Copyright (C) 2005 - 2009 Skomoroh.\n"
-"Copyright (C) 2020 - 2026 PySolFC.\n"
+"Copyright (C) 2020 - %(copyrightyear)s PySolFC.\n"
 "All Rights Reserved.\n"
 "\n"
 "PySol is free software distributed under the terms\n"
@@ -2571,7 +2571,7 @@ msgstr ""
 "Copyright (C) 1998 - 2003 Markus F.X.J. Oberhumer.\n"
 "Copyright (C) 2003 Mt. Hood Playing Card Co.\n"
 "Copyright (C) 2005 - 2009 Skomoroh.\n"
-"Copyright (C) 2020 - 2026 PySolFC.\n"
+"Copyright (C) 2020 - %(copyrightyear)s PySolFC.\n"
 "Tutti i diritti riservati.\n"
 "\n"
 "PySol è software libero distribuito alle condizioni\n"
@@ -2710,11 +2710,11 @@ msgstr "Aiuto"
 
 #: pysollib/kivy/menubar.py:319 pysollib/kivy/menubar.py:349
 msgid "<Add>"
-msgstr ""
+msgstr "<Aggiungi>"
 
 #: pysollib/kivy/menubar.py:319 pysollib/kivy/menubar.py:353
 msgid "<Remove>"
-msgstr ""
+msgstr "<Rimuovi>"
 
 #: pysollib/kivy/menubar.py:335
 msgid "Recent games"
@@ -6431,6 +6431,12 @@ msgstr "Barra di stat&o"
 #| msgid "Other Categories"
 msgid "Othe&r graphics"
 msgstr "Altre categorie"
+
+msgid "Add..."
+msgstr "Aggiungi..."
+
+msgid "Remove"
+msgstr "Rimuovi"
 
 #: pysollib/ui/tktile/menubar.py:953
 msgid "&Help"

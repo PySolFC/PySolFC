@@ -30,7 +30,8 @@ from pysollib.pysoltk import HTMLViewer
 from pysollib.pysoltk import MfxMessageDialog
 from pysollib.pysoltk import PysolAboutDialog
 from pysollib.pysoltk import make_help_toplevel
-from pysollib.settings import PACKAGE_URL, TITLE, TOOLKIT, VERSION
+from pysollib.settings import COPYRIGHT_YEAR, PACKAGE_URL, TITLE, \
+    TOOLKIT, VERSION
 
 
 # ************************************************************************
@@ -56,14 +57,15 @@ def help_about(app, timeout=0, sound=True):
 Copyright (C) 1998 - 2003 Markus F.X.J. Oberhumer.
 Copyright (C) 2003 Mt. Hood Playing Card Co.
 Copyright (C) 2005 - 2009 Skomoroh.
-Copyright (C) 2020 - 2026 PySolFC.
+Copyright (C) 2020 - %(copyrightyear)s PySolFC.
 All Rights Reserved.
 
 PySol is free software distributed under the terms
 of the GNU General Public License.
 
 For more information about this application visit''') %
-                         {'description': t, 'versioninfo': version},
+                         {'description': t, 'versioninfo': version,
+                          'copyrightyear': COPYRIGHT_YEAR},
                          url=PACKAGE_URL,
                          image=app.gimages.logos[2],
                          strings=strings, default=0,
