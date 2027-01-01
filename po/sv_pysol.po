@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 22:07+0100\n"
+"POT-Creation-Date: 2027-01-01 18:43+0000\n"
 "PO-Revision-Date: 2026-12-20 19:14+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -119,7 +119,7 @@ msgstr "Drag"
 msgid "Total moves"
 msgstr "Totalt antal drag"
 
-#: data/pysolfc.glade:1280 pysollib/settings.py:74
+#: data/pysolfc.glade:1280 pysollib/settings.py:76
 msgid "Top 10"
 msgstr "Topp 10"
 
@@ -205,7 +205,7 @@ msgstr "Markering när inget passar:"
 #: data/pysolfc.glade:2743 data/pysolfc.glade:2820 data/pysolfc.glade:3622
 #: data/pysolfc.glade:3699 data/pysolfc.glade:3776 data/pysolfc.glade:3853
 #: data/pysolfc.glade:3930 data/pysolfc.glade:4007 data/pysolfc.glade:4084
-#: pysollib/tile/fontsdialog.py:196 pysollib/tk/fontsdialog.py:181
+#: pysollib/tile/fontsdialog.py:207 pysollib/tk/fontsdialog.py:189
 #: pysollib/ui/tktile/colorsdialog.py:92
 msgid "Change..."
 msgstr "Ändra..."
@@ -218,43 +218,43 @@ msgstr "Textfärg:"
 msgid "Set font"
 msgstr "Ange typsnitt"
 
-#: data/pysolfc.glade:3216 pysollib/tile/fontsdialog.py:176
-#: pysollib/tk/fontsdialog.py:163
+#: data/pysolfc.glade:3216 pysollib/tile/fontsdialog.py:187
+#: pysollib/tk/fontsdialog.py:171
 msgid "HTML: "
 msgstr "HTML: "
 
-#: data/pysolfc.glade:3242 pysollib/tile/fontsdialog.py:177
-#: pysollib/tk/fontsdialog.py:164
+#: data/pysolfc.glade:3242 pysollib/tile/fontsdialog.py:188
+#: pysollib/tk/fontsdialog.py:172
 msgid "Small: "
 msgstr "Liten: "
 
-#: data/pysolfc.glade:3268 pysollib/tile/fontsdialog.py:178
-#: pysollib/tk/fontsdialog.py:165
+#: data/pysolfc.glade:3268 pysollib/tile/fontsdialog.py:189
+#: pysollib/tk/fontsdialog.py:173
 msgid "Fixed: "
 msgstr "Fast bredd: "
 
-#: data/pysolfc.glade:3294 pysollib/tile/fontsdialog.py:179
-#: pysollib/tk/fontsdialog.py:166
+#: data/pysolfc.glade:3294 pysollib/tile/fontsdialog.py:190
+#: pysollib/tk/fontsdialog.py:174
 msgid "Tableau default: "
 msgstr "Tablå, standard: "
 
-#: data/pysolfc.glade:3320 pysollib/tile/fontsdialog.py:180
-#: pysollib/tk/fontsdialog.py:167
+#: data/pysolfc.glade:3320 pysollib/tile/fontsdialog.py:191
+#: pysollib/tk/fontsdialog.py:175
 msgid "Tableau fixed: "
 msgstr "Tablå, fast bredd: "
 
-#: data/pysolfc.glade:3346 pysollib/tile/fontsdialog.py:182
-#: pysollib/tk/fontsdialog.py:169
+#: data/pysolfc.glade:3346 pysollib/tile/fontsdialog.py:193
+#: pysollib/tk/fontsdialog.py:177
 msgid "Tableau small: "
 msgstr "Tablå, liten: "
 
-#: data/pysolfc.glade:3372 pysollib/tile/fontsdialog.py:181
-#: pysollib/tk/fontsdialog.py:168
+#: data/pysolfc.glade:3372 pysollib/tile/fontsdialog.py:192
+#: pysollib/tk/fontsdialog.py:176
 msgid "Tableau large: "
 msgstr "Tablå, stor: "
 
 #: data/pysolfc.glade:4127 pysollib/pysolgtk/menubar.py:678
-#: pysollib/ui/tktile/menubar.py:1694
+#: pysollib/ui/tktile/menubar.py:1702
 msgid "Sound settings"
 msgstr "Ljudinställningar"
 
@@ -273,8 +273,10 @@ msgstr "Ljudeffekternas volym:"
 msgid "Music volume:"
 msgstr "Musikvolym:"
 
-#: data/pysolfc.glade:4392 pysollib/tk/soundoptionsdialog.py:131
-msgid "Enable samles"
+#: data/pysolfc.glade:4392 pysollib/tile/soundoptionsdialog.py:156
+#: pysollib/tile/soundoptionsdialog.py:165
+#: pysollib/tk/soundoptionsdialog.py:131
+msgid "Enable samples"
 msgstr "Aktivera ljudeffekter"
 
 #: pysollib/actions.py:276 pysollib/kivy/menubar.py:405
@@ -284,8 +286,8 @@ msgid "New game"
 msgstr "Nytt spel"
 
 #: pysollib/actions.py:291 pysollib/kivy/menubar.py:2051
-#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1361
-#: pysollib/ui/tktile/menubar.py:1381
+#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1365
+#: pysollib/ui/tktile/menubar.py:1385
 msgid "Select game"
 msgstr "Välj spel"
 
@@ -321,17 +323,17 @@ msgstr ""
 #: pysollib/kivy/tkwidget.py:104 pysollib/pysolgtk/playeroptionsdialog.py:79
 #: pysollib/pysolgtk/selecttile.py:174 pysollib/pysolgtk/tkhtml.py:540
 #: pysollib/pysolgtk/tkstats.py:558 pysollib/pysolgtk/tkwidget.py:150
-#: pysollib/tile/fontsdialog.py:152 pysollib/tile/fontsdialog.py:216
+#: pysollib/tile/fontsdialog.py:163 pysollib/tile/fontsdialog.py:227
 #: pysollib/tile/playeroptionsdialog.py:90 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:731
 #: pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tile/soundoptionsdialog.py:211
 #: pysollib/tile/soundoptionsdialog.py:273 pysollib/tile/timeoutsdialog.py:93
 #: pysollib/tile/tkstats.py:104 pysollib/tile/tkstats.py:612
 #: pysollib/tile/tkstats.py:726 pysollib/tile/tkstats.py:814
 #: pysollib/tile/tkwidget.py:149 pysollib/tile/tkwidget.py:394
-#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
-#: pysollib/tk/fontsdialog.py:199 pysollib/tk/playeroptionsdialog.py:66
+#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:141
+#: pysollib/tk/fontsdialog.py:207 pysollib/tk/playeroptionsdialog.py:66
 #: pysollib/tk/playeroptionsdialog.py:141 pysollib/tk/selectcardset.py:315
 #: pysollib/tk/selectcardset.py:510 pysollib/tk/selecttile.py:167
 #: pysollib/tk/soundoptionsdialog.py:155 pysollib/tk/soundoptionsdialog.py:196
@@ -341,9 +343,10 @@ msgstr ""
 #: pysollib/tk/tkstats.py:718 pysollib/tk/tkstats.py:802
 #: pysollib/tk/tkstats.py:969 pysollib/tk/tkwidget.py:140
 #: pysollib/tk/tkwidget.py:350 pysollib/tk/wizarddialog.py:131
+#: pysollib/ui/tktile/addldatafolderdialog.py:124
 #: pysollib/ui/tktile/colorsdialog.py:124
 #: pysollib/ui/tktile/edittextdialog.py:40
-#: pysollib/ui/tktile/gameinfodialog.py:152 pysollib/ui/tktile/tkhtml.py:439
+#: pysollib/ui/tktile/gameinfodialog.py:152 pysollib/ui/tktile/tkhtml.py:468
 msgid "&OK"
 msgstr "&OK"
 
@@ -358,21 +361,23 @@ msgstr "&Nästa nummer"
 #: pysollib/kivy/selectcardset.py:56
 #: pysollib/pysolgtk/playeroptionsdialog.py:79
 #: pysollib/pysolgtk/selectcardset.py:230 pysollib/pysolgtk/selectgame.py:325
-#: pysollib/pysolgtk/selecttile.py:174 pysollib/tile/fontsdialog.py:152
-#: pysollib/tile/fontsdialog.py:216 pysollib/tile/playeroptionsdialog.py:90
+#: pysollib/pysolgtk/selecttile.py:174 pysollib/tile/fontsdialog.py:163
+#: pysollib/tile/fontsdialog.py:227 pysollib/tile/playeroptionsdialog.py:90
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectcardset.py:1033
 #: pysollib/tile/selectgame.py:317 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:389
-#: pysollib/tile/selecttile.py:727 pysollib/tile/soundoptionsdialog.py:182
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:393
+#: pysollib/tile/selecttile.py:731 pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tile/timeoutsdialog.py:93 pysollib/tile/tkwidget.py:394
-#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
-#: pysollib/tk/fontsdialog.py:199 pysollib/tk/menubar.py:98
+#: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:141
+#: pysollib/tk/fontsdialog.py:207 pysollib/tk/menubar.py:98
 #: pysollib/tk/menubar.py:99 pysollib/tk/playeroptionsdialog.py:66
 #: pysollib/tk/playeroptionsdialog.py:141 pysollib/tk/selectcardset.py:315
 #: pysollib/tk/selectgame.py:312 pysollib/tk/selectgame.py:443
 #: pysollib/tk/selecttile.py:167 pysollib/tk/soundoptionsdialog.py:155
 #: pysollib/tk/timeoutsdialog.py:91 pysollib/tk/tkwidget.py:350
-#: pysollib/tk/wizarddialog.py:131 pysollib/ui/tktile/colorsdialog.py:124
+#: pysollib/tk/wizarddialog.py:131
+#: pysollib/ui/tktile/addldatafolderdialog.py:124
+#: pysollib/ui/tktile/colorsdialog.py:124
 #: pysollib/ui/tktile/edittextdialog.py:40
 msgid "&Cancel"
 msgstr "&Avbryt"
@@ -572,6 +577,10 @@ msgstr "Ställ in spelaralternativ"
 msgid "Set fonts"
 msgstr "Ställ in typsnitt"
 
+#: pysollib/actions.py:899
+msgid "Data folders"
+msgstr ""
+
 #: pysollib/app.py:446 pysollib/main.py:421
 #, python-format
 msgid "can't find game: %(game)s"
@@ -579,16 +588,16 @@ msgstr "kan inte hitta spelet: %(game)s"
 
 #: pysollib/app.py:661 pysollib/pysolgtk/selectgame.py:325
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectgame.py:513
-#: pysollib/tile/selecttile.py:389 pysollib/tk/selectgame.py:443
+#: pysollib/tile/selecttile.py:393 pysollib/tk/selectgame.py:443
 #: pysollib/ui/tktile/menubar.py:569
 msgid "&Select"
 msgstr "&Välj"
 
-#: pysollib/app.py:661 pysollib/help.py:46
+#: pysollib/app.py:661 pysollib/help.py:47
 msgid "&Nice"
 msgstr "&Trevligt"
 
-#: pysollib/app.py:661 pysollib/help.py:48
+#: pysollib/app.py:661 pysollib/help.py:49
 msgid "&Enjoy"
 msgstr "&Ha så kul"
 
@@ -678,7 +687,7 @@ msgstr "&Regler"
 msgid "&Info..."
 msgstr "&Information..."
 
-#: pysollib/app.py:669 pysollib/help.py:46
+#: pysollib/app.py:669 pysollib/help.py:47
 msgid "&Credits"
 msgstr "&Medverkande"
 
@@ -693,12 +702,12 @@ msgid "&Play this game"
 msgstr "S&pela det här spelet"
 
 #: pysollib/app.py:672 pysollib/tile/selectcardset.py:1033
-#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
+#: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:731
 msgid "C&lear"
 msgstr "&Rensa"
 
 #: pysollib/app.py:673 pysollib/pysolgtk/selecttile.py:174
-#: pysollib/tile/selecttile.py:388 pysollib/tk/selecttile.py:167
+#: pysollib/tile/selecttile.py:392 pysollib/tk/selecttile.py:167
 msgid "&Solid color..."
 msgstr "&Enfärgad bakgrund..."
 
@@ -1087,7 +1096,7 @@ msgstr ""
 "\n"
 "Rapportera det här programfelet."
 
-#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2333
+#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2341
 msgid "Save game error"
 msgstr "Fel vid sparande av spel"
 
@@ -2480,25 +2489,25 @@ msgstr ""
 "Tablå. Bygg fallande oavsett färg. Alla uppvända kort kan flyttas oavsett "
 "följd."
 
-#: pysollib/help.py:43
+#: pysollib/help.py:44
 msgid "A Python Solitaire Game Collection"
 msgstr "En samling patienser i Python"
 
-#: pysollib/help.py:45
+#: pysollib/help.py:46
 msgid "A World Domination Project"
 msgstr "Ett projekt för världsherravälde"
 
-#: pysollib/help.py:49
+#: pysollib/help.py:50
 #, python-format
 msgid "Version %s"
 msgstr "Version %s"
 
-#: pysollib/help.py:50
+#: pysollib/help.py:51
 #, python-format
 msgid "About %s"
 msgstr "Om %s"
 
-#: pysollib/help.py:52
+#: pysollib/help.py:53
 #, python-format
 msgid ""
 "PySol Fan Club edition\n"
@@ -2531,11 +2540,11 @@ msgstr ""
 "\n"
 "Mer information om programmet finns på"
 
-#: pysollib/help.py:93
+#: pysollib/help.py:95
 msgid "Credits"
 msgstr "Medverkande"
 
-#: pysollib/help.py:94
+#: pysollib/help.py:96
 #, python-format
 msgid ""
 "%(app)s credits go to:\n"
@@ -2562,12 +2571,12 @@ msgstr ""
 "Grupperna bakom Python, %(gui_library)s, SDL & Linux\n"
 "för att ha gjort det här programmet möjligt"
 
-#: pysollib/help.py:131 pysollib/kivy/tkhtml.py:706
+#: pysollib/help.py:133 pysollib/kivy/tkhtml.py:706
 #, python-format
 msgid "%s HTML Problem"
 msgstr "%s – HTML-problem"
 
-#: pysollib/help.py:132
+#: pysollib/help.py:134
 #, python-format
 msgid ""
 "Cannot find help document\n"
@@ -2576,7 +2585,7 @@ msgstr ""
 "Kan inte hitta hjälpdokumentet\n"
 "%s"
 
-#: pysollib/help.py:145
+#: pysollib/help.py:147
 #, python-format
 msgid "%s Help"
 msgstr "%s – hjälp"
@@ -3050,12 +3059,12 @@ msgid "Violet"
 msgstr "Violett"
 
 #: pysollib/kivy/menubar.py:1049 pysollib/tile/selecttile.py:83
-#: pysollib/tile/selecttile.py:666
+#: pysollib/tile/selecttile.py:670
 msgid "Tiles"
 msgstr "Bakgrundsmönster"
 
 #: pysollib/kivy/menubar.py:1051 pysollib/tile/selecttile.py:87
-#: pysollib/tile/selecttile.py:665
+#: pysollib/tile/selecttile.py:669
 msgid "Images"
 msgstr "Bilder"
 
@@ -3231,7 +3240,7 @@ msgstr "Om %s..."
 msgid "Menu"
 msgstr "Meny"
 
-#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1302
+#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1306
 msgid "<none>"
 msgstr "<inget>"
 
@@ -3247,14 +3256,14 @@ msgstr "Arkivmeny"
 msgid "Assists"
 msgstr "Spelhjälp"
 
-#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:491
-#: pysollib/ui/tktile/menubar.py:1515
+#: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:495
+#: pysollib/ui/tktile/menubar.py:1523
 #, python-format
 msgid "%s files"
 msgstr "%s-filer"
 
-#: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:493
-#: pysollib/ui/tktile/menubar.py:1516
+#: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:497
+#: pysollib/ui/tktile/menubar.py:1524
 msgid "All files"
 msgstr "Alla filer"
 
@@ -3266,11 +3275,11 @@ msgstr "läser in spel från:"
 msgid "game saved to:"
 msgstr "spelet sparades i:"
 
-#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1983
+#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1991
 msgid "Note"
 msgstr "Observera"
 
-#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1984
+#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1992
 #, python-format
 msgid ""
 "These settings will take effect\n"
@@ -3290,7 +3299,7 @@ msgstr "&Läs in"
 msgid "Select cardset"
 msgstr "Välj kortuppsättning"
 
-#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2319
+#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2327
 msgid "Solitaire Wizard"
 msgstr "Patiensguide"
 
@@ -3823,7 +3832,7 @@ msgstr "Öppna spel"
 msgid "Save Game"
 msgstr "Spara spel"
 
-#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2072
+#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2080
 msgid "Select table background"
 msgstr "Välj bordsbakgrund"
 
@@ -3916,9 +3925,9 @@ msgstr "Om spelet"
 #: pysollib/pysolgtk/selectgame.py:114 pysollib/tile/selectcardset.py:912
 #: pysollib/tile/selectcardset.py:916 pysollib/tile/selectgame.py:464
 #: pysollib/tile/selectgame.py:767 pysollib/tile/selectgame.py:1092
-#: pysollib/tile/selectgame.py:1096 pysollib/tile/selecttile.py:277
-#: pysollib/tile/selecttile.py:279 pysollib/tile/selecttile.py:686
-#: pysollib/tile/selecttile.py:690 pysollib/tk/selectgame.py:398
+#: pysollib/tile/selectgame.py:1096 pysollib/tile/selecttile.py:280
+#: pysollib/tile/selecttile.py:282 pysollib/tile/selecttile.py:690
+#: pysollib/tile/selecttile.py:694 pysollib/tk/selectgame.py:398
 #: pysollib/ui/tktile/gameinfodialog.py:86 pysollib/wizardutil.py:113
 msgid "Name:"
 msgstr "Namn:"
@@ -3939,7 +3948,7 @@ msgstr "Kategori:"
 #: pysollib/tile/selectcardset.py:937 pysollib/tile/selectcardset.py:941
 #: pysollib/tile/selectgame.py:467 pysollib/tile/selectgame.py:774
 #: pysollib/tile/selectgame.py:1141 pysollib/tile/selectgame.py:1145
-#: pysollib/tile/selecttile.py:697 pysollib/tile/selecttile.py:701
+#: pysollib/tile/selecttile.py:701 pysollib/tile/selecttile.py:705
 #: pysollib/tk/selectcardset.py:448 pysollib/tk/selectgame.py:401
 #: pysollib/ui/tktile/gameinfodialog.py:95 pysollib/wizardutil.py:156
 #: pysollib/wizardutil.py:204 pysollib/wizardutil.py:269
@@ -4016,7 +4025,7 @@ msgstr "Alla bakgrunder"
 msgid "(no tiles)"
 msgstr "(inga bakgrundsmönster)"
 
-#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:409
+#: pysollib/pysolgtk/selecttile.py:190 pysollib/tile/selecttile.py:413
 #: pysollib/tk/selecttile.py:185
 msgid "Select table color"
 msgstr "Välj bordsfärg"
@@ -4124,7 +4133,7 @@ msgstr "Spelade spel: vunna/förlorade"
 msgid "Close"
 msgstr "Stäng"
 
-#: pysollib/pysolgtk/tkhtml.py:440 pysollib/ui/tktile/tkhtml.py:319
+#: pysollib/pysolgtk/tkhtml.py:440 pysollib/ui/tktile/tkhtml.py:348
 #, python-format
 msgid ""
 "%(app)s HTML limitation:\n"
@@ -4141,11 +4150,11 @@ msgstr ""
 "för att öppna följande URL:\n"
 "%(url)s\n"
 
-#: pysollib/pysolgtk/tkhtml.py:467 pysollib/ui/tktile/tkhtml.py:347
+#: pysollib/pysolgtk/tkhtml.py:467 pysollib/ui/tktile/tkhtml.py:376
 msgid "Unable to service request:\n"
 msgstr "Kan inte utföra begäran:\n"
 
-#: pysollib/pysolgtk/tkhtml.py:538 pysollib/ui/tktile/tkhtml.py:436
+#: pysollib/pysolgtk/tkhtml.py:538 pysollib/ui/tktile/tkhtml.py:465
 #, python-format
 msgid "%(app)s HTML Problem"
 msgstr "%(app)s HTML-problem"
@@ -4976,35 +4985,39 @@ msgstr "Inte vunnet"
 msgid "Perfect"
 msgstr "Perfekt"
 
-#: pysollib/tile/fontsdialog.py:89 pysollib/tk/fontsdialog.py:76
+#: pysollib/tile/fontsdialog.py:88 pysollib/tk/fontsdialog.py:75
 msgid "abcdefghABCDEFGH"
 msgstr "abcdefghABCDEFGH"
 
-#: pysollib/tile/fontsdialog.py:100
+#: pysollib/tile/fontsdialog.py:102
 msgid "Fonts list"
 msgstr "Typsnittslista"
 
-#: pysollib/tile/fontsdialog.py:102 pysollib/tk/fontsdialog.py:85
+#: pysollib/tile/fontsdialog.py:104 pysollib/tk/fontsdialog.py:84
 msgid "Bold"
 msgstr "Fet"
 
-#: pysollib/tile/fontsdialog.py:106 pysollib/tk/fontsdialog.py:89
+#: pysollib/tile/fontsdialog.py:108 pysollib/tk/fontsdialog.py:88
 msgid "Italic"
 msgstr "Kursiv"
 
-#: pysollib/tile/fontsdialog.py:112 pysollib/tile/selectcardset.py:768
+#: pysollib/tile/fontsdialog.py:112 pysollib/tk/fontsdialog.py:92
+msgid "Underline"
+msgstr ""
+
+#: pysollib/tile/fontsdialog.py:118 pysollib/tile/selectcardset.py:768
 #: pysollib/tile/selectcardset.py:923 pysollib/tile/selectcardset.py:927
-#: pysollib/tile/selecttile.py:709 pysollib/tile/selecttile.py:713
+#: pysollib/tile/selecttile.py:713 pysollib/tile/selecttile.py:717
 #: pysollib/tk/selectcardset.py:453
 msgid "Size:"
 msgstr "Storlek:"
 
-#: pysollib/tile/fontsdialog.py:193 pysollib/tile/selecttile.py:235
-#: pysollib/tk/fontsdialog.py:178
+#: pysollib/tile/fontsdialog.py:204 pysollib/tile/selecttile.py:235
+#: pysollib/tk/fontsdialog.py:186
 msgid "Default"
 msgstr "Standard"
 
-#: pysollib/tile/fontsdialog.py:207 pysollib/tk/fontsdialog.py:191
+#: pysollib/tile/fontsdialog.py:218 pysollib/tk/fontsdialog.py:199
 msgid "Select font"
 msgstr "Välj typsnitt"
 
@@ -5135,7 +5148,7 @@ msgid "Preserve aspect ratio"
 msgstr "Behåll proportionerna"
 
 #: pysollib/tile/selectcardset.py:581 pysollib/tile/selectgame.py:691
-#: pysollib/tile/selecttile.py:586
+#: pysollib/tile/selecttile.py:590
 msgid "Advanced search"
 msgstr "Avancerad sökning"
 
@@ -5291,8 +5304,8 @@ msgstr "Originalspel"
 msgid "Solid Colors"
 msgstr "Enfärgade bakgrunder"
 
-#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:513
-#: pysollib/tile/selecttile.py:544
+#: pysollib/tile/selecttile.py:183 pysollib/tile/selecttile.py:517
+#: pysollib/tile/selecttile.py:548
 msgid "Import File"
 msgstr "Importera fil"
 
@@ -5300,7 +5313,7 @@ msgstr "Importera fil"
 msgid "Tiles list"
 msgstr "Lista över bakgrunder"
 
-#: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:660
+#: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:664
 msgid "Tile"
 msgstr "Upprepa"
 
@@ -5312,47 +5325,47 @@ msgstr "Sträck ut"
 msgid "Image scaling:"
 msgstr "Bildskalning:"
 
-#: pysollib/tile/selecttile.py:264
+#: pysollib/tile/selecttile.py:267
 msgid "Select File..."
 msgstr "Välj fil..."
 
-#: pysollib/tile/selecttile.py:287 pysollib/tile/selecttile.py:295
+#: pysollib/tile/selecttile.py:290 pysollib/tile/selecttile.py:298
 msgid "Scaling:"
 msgstr "Skalning:"
 
-#: pysollib/tile/selecttile.py:305
+#: pysollib/tile/selecttile.py:308
 msgid "Preview:"
 msgstr "Förhandsvisning:"
 
-#: pysollib/tile/selecttile.py:345
+#: pysollib/tile/selecttile.py:350
 msgid "Import"
 msgstr "Importera"
 
-#: pysollib/tile/selecttile.py:351
+#: pysollib/tile/selecttile.py:356
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: pysollib/tile/selecttile.py:490
+#: pysollib/tile/selecttile.py:494
 msgid "All images"
 msgstr "Alla bilder"
 
-#: pysollib/tile/selecttile.py:514
+#: pysollib/tile/selecttile.py:518
 msgid "The selected file no longer exists."
 msgstr "Den valda filen finns inte längre."
 
-#: pysollib/tile/selecttile.py:545
+#: pysollib/tile/selecttile.py:549
 msgid "Failed to import file."
 msgstr "Filen kunde inte importeras."
 
-#: pysollib/tile/selecttile.py:661
+#: pysollib/tile/selecttile.py:665
 msgid "SD"
 msgstr "SD"
 
-#: pysollib/tile/selecttile.py:662
+#: pysollib/tile/selecttile.py:666
 msgid "HD"
 msgstr "HD"
 
-#: pysollib/tile/selecttile.py:663
+#: pysollib/tile/selecttile.py:667
 msgid "4K"
 msgstr "4K"
 
@@ -5388,11 +5401,6 @@ msgstr "Musik aktiverad"
 #: pysollib/tile/soundoptionsdialog.py:147
 msgid "Music volume"
 msgstr "Musikvolym"
-
-#: pysollib/tile/soundoptionsdialog.py:156
-#: pysollib/tile/soundoptionsdialog.py:165
-msgid "Enable samples"
-msgstr "Aktivera ljudeffekter"
 
 #: pysollib/tile/soundoptionsdialog.py:199
 msgid "No music found"
@@ -5600,6 +5608,34 @@ msgstr "Sessions&logg..."
 #: pysollib/tk/tkstats.py:596
 msgid "&Full log..."
 msgstr "&Fullständig logg..."
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:50
+msgid "Additional data folders:"
+msgstr ""
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:67
+msgid "Add..."
+msgstr "Lägg till..."
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:70
+msgid "Remove"
+msgstr "Ta bort"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:76
+#, fuzzy
+#| msgid ""
+#| "These settings will take effect\n"
+#| "the next time you restart the %(app)s"
+msgid "Data folder changes will take effect the next time you restart the app."
+msgstr ""
+"De här inställningarna börjar gälla\n"
+"nästa gång du startar om %(app)s"
+
+#: pysollib/ui/tktile/addldatafolderdialog.py:95
+#, fuzzy
+#| msgid "Select table color"
+msgid "Select data folder"
+msgstr "Välj bordsfärg"
 
 #: pysollib/ui/tktile/colorsdialog.py:79
 msgid "Highlight same rank/suit 1:"
@@ -6247,94 +6283,94 @@ msgstr "Stat&usrad"
 msgid "Othe&r graphics"
 msgstr "Ö&vrig grafik"
 
-msgid "Add..."
-msgstr "Lägg till..."
+#: pysollib/ui/tktile/menubar.py:935
+#, fuzzy
+#| msgid "&Colors..."
+msgid "&Data folders..."
+msgstr "&Färger..."
 
-msgid "Remove"
-msgstr "Ta bort"
-
-#: pysollib/ui/tktile/menubar.py:953
+#: pysollib/ui/tktile/menubar.py:957
 msgid "&Help"
 msgstr "&Hjälp"
 
-#: pysollib/ui/tktile/menubar.py:956
+#: pysollib/ui/tktile/menubar.py:960
 msgid "&Contents"
 msgstr "&Innehåll"
 
-#: pysollib/ui/tktile/menubar.py:959
+#: pysollib/ui/tktile/menubar.py:963
 msgid "&How to use PySol"
 msgstr "Så &använder du PySol"
 
-#: pysollib/ui/tktile/menubar.py:962
+#: pysollib/ui/tktile/menubar.py:966
 msgid "&Rules for this game"
 msgstr "&Regler för det här spelet"
 
-#: pysollib/ui/tktile/menubar.py:966
+#: pysollib/ui/tktile/menubar.py:970
 msgid "What's &new?"
 msgstr "Vad är &nytt?"
 
-#: pysollib/ui/tktile/menubar.py:969
+#: pysollib/ui/tktile/menubar.py:973
 msgid "R&eport a bug"
 msgstr "&Rapportera ett fel"
 
-#: pysollib/ui/tktile/menubar.py:972
+#: pysollib/ui/tktile/menubar.py:976
 msgid "&License terms"
 msgstr "&Licensvillkor"
 
-#: pysollib/ui/tktile/menubar.py:977
+#: pysollib/ui/tktile/menubar.py:981
 #, python-format
 msgid "&About %s..."
 msgstr "&Om %s..."
 
-#: pysollib/ui/tktile/menubar.py:1135
+#: pysollib/ui/tktile/menubar.py:1139
 msgid "All &games..."
 msgstr "Alla &spel..."
 
-#: pysollib/ui/tktile/menubar.py:1197
+#: pysollib/ui/tktile/menubar.py:1201
 msgid "&Mahjongg games"
 msgstr "&Mahjongg-spel"
 
-#: pysollib/ui/tktile/menubar.py:1222
+#: pysollib/ui/tktile/menubar.py:1226
 msgid "&Popular games"
 msgstr "&Populära spel"
 
-#: pysollib/ui/tktile/menubar.py:1230
+#: pysollib/ui/tktile/menubar.py:1234
 msgid "&French games"
 msgstr "Spel med &franska kort"
 
-#: pysollib/ui/tktile/menubar.py:1237
+#: pysollib/ui/tktile/menubar.py:1241
 msgid "&Oriental games"
 msgstr "Spel med österländska &kort"
 
-#: pysollib/ui/tktile/menubar.py:1245
+#: pysollib/ui/tktile/menubar.py:1249
 msgid "&Special games"
 msgstr "&Specialspel"
 
-#: pysollib/ui/tktile/menubar.py:1251
+#: pysollib/ui/tktile/menubar.py:1255
 msgid "&Custom games"
 msgstr "&Anpassade spel"
 
-#: pysollib/ui/tktile/menubar.py:1260
+#: pysollib/ui/tktile/menubar.py:1264
 msgid "&All games by name"
 msgstr "&Alla spel efter namn"
 
-#: pysollib/ui/tktile/menubar.py:1425
+#: pysollib/ui/tktile/menubar.py:1429
 msgid "&Clear recent games"
 msgstr "&Rensa senaste spelen"
 
-#: pysollib/ui/tktile/menubar.py:1533
+#: pysollib/ui/tktile/menubar.py:1541
 msgid "Clear recent games"
 msgstr "Rensa senaste spelen"
 
-#: pysollib/ui/tktile/menubar.py:1534
+#: pysollib/ui/tktile/menubar.py:1542
 msgid "Clear the recent games list?"
 msgstr "Rensa listan över senaste spelen?"
 
-#: pysollib/ui/tktile/menubar.py:1569
+#: pysollib/ui/tktile/menubar.py:1577
 msgid "Export game error"
 msgstr "Fel vid export av spel"
 
-#: pysollib/ui/tktile/menubar.py:1570
+#: pysollib/ui/tktile/menubar.py:1578
 msgid ""
 "\n"
 "Unsupported game for export.\n"
@@ -6342,11 +6378,11 @@ msgstr ""
 "\n"
 "Spelet stöds inte för export.\n"
 
-#: pysollib/ui/tktile/menubar.py:1606 pysollib/ui/tktile/menubar.py:1640
+#: pysollib/ui/tktile/menubar.py:1614 pysollib/ui/tktile/menubar.py:1648
 msgid "Import game error"
 msgstr "Fel vid import av spel"
 
-#: pysollib/ui/tktile/menubar.py:1607
+#: pysollib/ui/tktile/menubar.py:1615
 msgid ""
 "\n"
 "Unsupported game for import.\n"
@@ -6354,7 +6390,7 @@ msgstr ""
 "\n"
 "Spelet stöds inte för import.\n"
 
-#: pysollib/ui/tktile/menubar.py:2334
+#: pysollib/ui/tktile/menubar.py:2342
 #, python-format
 msgid ""
 "\n"
@@ -6367,11 +6403,11 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: pysollib/ui/tktile/menubar.py:2361
+#: pysollib/ui/tktile/menubar.py:2369
 msgid "Delete game"
 msgstr "Ta bort spel"
 
-#: pysollib/ui/tktile/menubar.py:2362
+#: pysollib/ui/tktile/menubar.py:2370
 #, python-format
 msgid "Delete the game %s?"
 msgstr "Ta bort spelet %s?"
@@ -6804,6 +6840,9 @@ msgstr "Reserver"
 #: pysollib/wizardutil.py:397
 msgid "Opening deal"
 msgstr "Inledande giv"
+
+#~ msgid "Enable samles"
+#~ msgstr "Aktivera ljudeffekter"
 
 #~ msgid "English"
 #~ msgstr "Engelska"
